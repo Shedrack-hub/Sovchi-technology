@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hardware Installation Services</title>
+  <link rel="stylesheet" href="./src/output.css" />
+  <script src="script.js" defer></script>
+</head>
+<body class="bg-[#0F172A] text-gray-100">
+<header class="flex justify-between items-center px-6 py-4 bg-[#1E293B] shadow-md">
+  <!-- Logo -->
+  <div>
+    <img src="img/logo.png" alt="Sovchi Technology Logo" width="100" height="70" />
+  </div>
+
+  <!-- Navigation Links -->
+  <nav class="hidden md:flex gap-8 font-bold text-lg text-white">
+    <a href="#hero" class="hover:text-cyan-400 transition-colors duration-300">Home</a>
+    <a href="#about" class="hover:text-cyan-400 transition-colors duration-300">About Us</a>
+    <a href="#services" class="hover:text-cyan-400 transition-colors duration-300">Our Services</a>
+    <a href="#testimonials" class="hover:text-cyan-400 transition-colors duration-300">Testimonials</a>
+    <a href="#faq" class="hover:text-cyan-400 transition-colors duration-300">FAQ</a>
+    <a href="#request-quote" class="hover:text-cyan-400 transition-colors duration-300">Request a Quote</a>
+    <a href="#contact-form" class="hover:text-cyan-400 transition-colors duration-300">Contact Us</a>
+  </nav>
+
+  <!-- Mobile Menu Button -->
+  <button class="md:hidden text-2xl text-white" id="menu-toggle">☰</button>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden absolute top-16 left-0 w-full bg-[#1E293B] shadow-lg">
+    <nav class="flex flex-col gap-4 p-4 font-bold text-lg text-white">
+      <a href="#hero" class="hover:text-cyan-400 transition-colors duration-300">Home</a>
+      <a href="#about" class="hover:text-cyan-400 transition-colors duration-300">About Us</a>
+      <a href="#services" class="hover:text-cyan-400 transition-colors duration-300">Our Services</a>
+      <a href="#testimonials" class="hover:text-cyan-400 transition-colors duration-300">Testimonials</a>
+      <a href="#faq" class="hover:text-cyan-400 transition-colors duration-300">FAQ</a>
+      <a href="#request-quote" class="hover:text-cyan-400 transition-colors duration-300">Request a Quote</a>
+      <a href="#contact-form" class="hover:text-cyan-400 transition-colors duration-300">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero Section -->
+  <section id="hero" class="h-[50vh] bg-[#020617] flex flex-col justify-center items-center text-center px-4">
+    <h1 class="text-cyan-400 text-[40px] font-bold">Sovchi Technology</h1>
+    <p class="text-slate-300 text-[20px] mt-2">
+      "Fast, reliable, and affordable hardware installation services for homes & businesses. Get in touch today!"
+    </p>
+    <a href="#contact-form"
+      class="bg-cyan-500 text-white px-6 py-2 rounded-lg mt-4 hover:bg-cyan-600 focus:outline-none focus:ring-2 focus:ring-white">
+      Call Us Now
+    </a>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="py-12 px-4 bg-[#1E293B]">
+    <h1 class="text-center text-[40px] font-bold mb-8 text-white">Who We Are</h1>
+    <div class="flex flex-col md:flex-row items-center gap-8">
+      <img class="w-full md:w-[45%] rounded-lg shadow-lg" src="img/abt.png" alt="About Us Image" />
+      <article class="w-full md:w-[45%] text-slate-300 leading-relaxed">
+        <p class="mb-4 text-[20px] font-semibold text-cyan-400">About Sovchi Technology</p>
+        <p>
+          Sovchi Technology is a hardware installation company that provides installation services for homes and
+          businesses. We have been in the industry for over 10 years and have a team of experienced professionals who
+          are dedicated to providing quality services to our clients. Our goal is to help our clients get the most out
+          of their hardware by providing them with reliable installation services that are tailored to their needs.
+        </p>
+      </article>
+    </div>
+
+    <!-- Why Choose Us -->
+    <div class="mt-12">
+      <h2 class="text-center text-[30px] font-bold text-white mb-8">Why Choose Us</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-[#0F172A] text-white p-6 rounded-lg shadow-lg">
+          <h3 class="text-[20px] font-bold mb-4">💼 Experienced Professionals</h3>
+          <p class="text-slate-300">
+            Our team has over 10 years of experience in hardware installation, ensuring top-notch service delivery.
+          </p>
+        </div>
+
+        <div class="bg-[#0F172A] text-white p-6 rounded-lg shadow-lg">
+          <h3 class="text-[20px] font-bold mb-4">⚙️ Tailored Solutions</h3>
+          <p class="text-slate-300">
+            We provide customized solutions to meet the unique needs of each client, whether for homes or businesses.
+          </p>
+        </div>
+
+        <div class="bg-[#0F172A] text-white p-6 rounded-lg shadow-lg">
+          <h3 class="text-[20px] font-bold mb-4">🔒 Reliable and Secure</h3>
+          <p class="text-slate-300">
+            We prioritize reliability and security in all our installations, giving you peace of mind.
+          </p>
+        </div>
+
+        <div class="bg-[#0F172A] text-white p-6 rounded-lg shadow-lg">
+          <h3 class="text-[20px] font-bold mb-4">📞 Excellent Support</h3>
+          <p class="text-slate-300">
+            Our customer support team is always available to assist you with any inquiries or issues.
+          </p>
+        </div>
+
+        <div class="bg-[#0F172A] text-white p-6 rounded-lg shadow-lg">
+          <h3 class="text-[20px] font-bold mb-4">💡 Innovative Solutions</h3>
+          <p class="text-slate-300">
+            We stay updated with the latest technology trends to provide innovative and efficient solutions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Services -->
+  <section id="services" class="py-12 px-4 bg-[#0F172A]">
+  <h2 class="text-center text-[40px] font-bold text-cyan-400 mb-8">Our Services</h2>
+  <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    
+    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+      <img src="img/cctv.jpg" alt="CCTV Installation" class="w-full h-[200px] object-cover">
+      <div class="p-6">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2">CCTV Installation</h3>
+        <p class="text-gray-300">
+          📷 Mobile phone integration, remote access, and security upgrades for your home or business.
+        </p>
+      </div>
+    </div>
+    
+    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+      <img src="img/solar.jpg" alt="Solar Panel Installation" class="w-full h-[200px] object-cover">
+      <div class="p-6">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2">Solar Panel Installation</h3>
+        <p class="text-gray-300">
+          🔋 Reliable power solutions for homes and businesses with solar panels and inverters.
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+      <img src="img/internal.jpg" alt="Network Installation" class="w-full h-[200px] object-cover">
+      <div class="p-6">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2">Internal Network Installation</h3>
+        <p class="text-gray-300">
+          🌐 Wi-Fi setup, LAN networking, and internal connectivity for seamless communication.
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+      <img src="img/dstv.jpg" alt="Satellite Installation" class="w-full h-[200px] object-cover">
+      <div class="p-6">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2">DSTV & Satellite Installation</h3>
+        <p class="text-gray-300">
+          📡 Setup for DSTV, MyTV, TSTV, and Free-to-Air services for your entertainment needs.
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+      <img src="img/electr.jpg" alt="Electrical Installation" class="w-full h-[200px] object-cover">
+      <div class="p-6">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2">Electrical Installation</h3>
+        <p class="text-gray-300">
+          ⚡ General wiring, power supply systems, and maintenance for homes and offices.
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+      <img src="img/key.jpg" alt="Key Programming" class="w-full h-[200px] object-cover">
+      <div class="p-6">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2">Door Card Key & Programming</h3>
+        <p class="text-gray-300">
+          🔑 Smart key solutions, access control, and advanced security systems for your property.
+        </p>
+      </div>
+    </div>
+    
+    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+      <img src="img/bet9ja.jpg" alt="Bet9ja Setup" class="w-full h-[200px] object-cover">
+      <div class="p-6">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2">Bet9ja Setup</h3>
+        <p class="text-gray-300">
+          🎲 Complete setup for Bet9ja shops, including hardware, software, and network configuration.
+        </p>
+      </div>
+    </div>
+    
+    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+      <img src="img/cbt.jpg" alt="CBT Setup" class="w-full h-[200px] object-cover">
+      <div class="p-6">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2">CBT Setup</h3>
+        <p class="text-gray-300">
+          💻 Setup and configuration of Computer-Based Test (CBT) centers for exams and training.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials" class="bg-[#0F172A] py-12">
+  <h2 class="text-center text-[40px] font-bold text-cyan-400 mb-8">What Our Customers Say</h2>
+  <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-4">
+    
+    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
+      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="img/esc.jpg" alt="John Doe">
+      <h3 class="text-lg font-bold text-cyan-400">John Doe</h3>
+      <p class="text-sm text-gray-400 mb-4">CEO, Excalde Hotel, Aba</p>
+      <div class="flex justify-center mb-4">
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-gray-500 text-xl">★</span>
+      </div>
+      <p class="text-gray-300 text-sm leading-relaxed">
+        "Sovchi Technology has been a game-changer for me. Their services are top-notch!"
+      </p>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
+      <!-- Company Logo or Image -->
+      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="img/company-logo.jpg" alt="Company Logo">
+    
+      <!-- Company Name -->
+      <h3 class="text-lg font-bold text-cyan-400">Tech Solutions Inc.</h3>
+    
+      <!-- Address -->
+      <p class="text-sm text-gray-400 mb-4">123 Tech Street, Silicon Valley, CA</p>
+    
+      <!-- Rating -->
+      <div class="flex justify-center mb-4">
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-gray-500 text-xl">★</span>
+      </div>
+    
+      <!-- Testimonial Text -->
+      <p class="text-gray-300 text-sm leading-relaxed">
+        "Tech Solutions Inc. provided exceptional service. Their team was professional, efficient, and delivered beyond our expectations. Highly recommended!"
+      </p>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
+      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
+      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
+      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
+      <div class="flex justify-center mb-4">
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+      </div>
+      <p class="text-gray-300 text-sm leading-relaxed">
+        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
+      </p>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
+      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
+      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
+      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
+      <div class="flex justify-center mb-4">
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+      </div>
+      <p class="text-gray-300 text-sm leading-relaxed">
+        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
+      </p>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
+      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
+      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
+      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
+      <div class="flex justify-center mb-4">
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+      </div>
+      <p class="text-gray-300 text-sm leading-relaxed">
+        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
+      </p>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
+      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
+      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
+      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
+      <div class="flex justify-center mb-4">
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+      </div>
+      <p class="text-gray-300 text-sm leading-relaxed">
+        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
+      </p>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
+      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
+      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
+      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
+      <div class="flex justify-center mb-4">
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+      </div>
+      <p class="text-gray-300 text-sm leading-relaxed">
+        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
+      </p>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
+      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
+      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
+      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
+      <div class="flex justify-center mb-4">
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+      </div>
+      <p class="text-gray-300 text-sm leading-relaxed">
+        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
+      </p>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
+      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
+      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
+      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
+      <div class="flex justify-center mb-4">
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+      </div>
+      <p class="text-gray-300 text-sm leading-relaxed">
+        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
+      </p>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
+      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
+      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
+      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
+      <div class="flex justify-center mb-4">
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+      </div>
+      <p class="text-gray-300 text-sm leading-relaxed">
+        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
+      </p>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
+      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer3.jpg" alt="Michael Johnson">
+      <h3 class="text-lg font-bold text-cyan-400">Michael Johnson</h3>
+      <p class="text-sm text-gray-400 mb-4">Owner, Tech Solutions</p>
+      <div class="flex justify-center mb-4">
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-yellow-500 text-xl">★</span>
+        <span class="text-gray-500 text-xl">★</span>
+      </div>
+      <p class="text-gray-300 text-sm leading-relaxed">
+        "Their attention to detail and commitment to quality is unmatched. Highly recommend!"
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Feedback Section -->
+<section id="feedback" class="py-12 bg-[#1E293B]">
+  <div class="container mx-auto px-4">
+    <h2 class="text-center text-[40px] font-bold text-cyan-400 mb-8">We Value Your Feedback</h2>
+    <p class="text-center text-slate-300 mb-8">
+      Share your experience with Sovchi Technology or let us know how we can improve.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      <!-- Feedback Form -->
+      <form id="feedbackForm" class="bg-[#0F172A] shadow-lg rounded-lg p-6">
+        <h3 class="text-center text-[30px] font-bold text-cyan-400 mb-6">Send Us Your Feedback</h3>
+        <div class="mb-4">
+          <label for="user-name" class="block text-gray-300 font-semibold mb-2">Your Name</label>
+          <input type="text" id="user-name" name="user-name" placeholder="Enter your name"
+            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
+          <p id="name-error" class="text-red-500 text-sm hidden">Name is required.</p>
+        </div>
+        <div class="mb-4">
+          <label for="user-email" class="block text-gray-300 font-semibold mb-2">Your Email</label>
+          <input type="email" id="user-email" name="user-email" placeholder="Enter your email"
+            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
+          <p id="email-error" class="text-red-500 text-sm hidden">Valid email is required.</p>
+        </div>
+        <div class="mb-4">
+          <label for="user-feedback" class="block text-gray-300 font-semibold mb-2">Your Feedback</label>
+          <textarea id="user-feedback" name="user-feedback" rows="4" placeholder="Share your thoughts"
+            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500"></textarea>
+          <p id="feedback-error" class="text-red-500 text-sm hidden">Feedback is required.</p>
+        </div>
+        <button type="submit"
+          class="bg-cyan-500 text-white px-6 py-2 rounded-lg hover:bg-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-400 w-full">
+          Submit Feedback
+        </button>
+        <p id="success-message" class="text-green-500 text-sm mt-4 hidden">Thank you for your feedback!</p>
+      </form>
+
+      <!-- Feedback Highlights -->
+      <div class="text-gray-300">
+        <h3 class="text-[30px] font-bold text-cyan-400 mb-6">Why Your Feedback Matters</h3>
+        <p class="mb-4">
+          At Sovchi Technology, we strive to improve our services based on your valuable input. Your feedback helps us
+          grow and serve you better.
+        </p>
+        <div class="bg-[#0F172A] p-4 rounded-lg shadow-lg mb-4">
+          <h4 class="text-cyan-400 font-bold mb-2">💡 Innovative Solutions</h4>
+          <p class="text-slate-300">
+            Your suggestions inspire us to develop cutting-edge solutions tailored to your needs.
+          </p>
+        </div>
+        <div class="bg-[#0F172A] p-4 rounded-lg shadow-lg mb-4">
+          <h4 class="text-cyan-400 font-bold mb-2">📞 Excellent Support</h4>
+          <p class="text-slate-300">
+            We use your feedback to enhance our customer support and ensure your satisfaction.
+          </p>
+        </div>
+        <div class="bg-[#0F172A] p-4 rounded-lg shadow-lg">
+          <h4 class="text-cyan-400 font-bold mb-2">🔒 Reliable Services</h4>
+          <p class="text-slate-300">
+            Your trust motivates us to maintain the highest standards of reliability and security.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio" class="bg-[#0F172A] py-12">
+  <h2 class="text-center text-[40px] font-bold text-cyan-400 mb-8">Our Portfolio</h2>
+  <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-4">
+    
+    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+      <img class="w-full h-[200px] object-cover" src="img/2.jpg" alt="Solar Panel Installation">
+      <div class="p-6">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2">Solar Panel Installation</h3>
+        <p class="text-gray-300">
+          🌞 A fully operational solar panel system installed for a residential property.
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+      <img class="w-full h-[200px] object-cover" src="img/3.jpg" alt="DSTV Dish Installation">
+      <div class="p-6">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2">DSTV Dish Installation</h3>
+        <p class="text-gray-300">
+          📡 Successfully installed and configured DSTV dish for seamless entertainment.
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+      <img class="w-full h-[200px] object-cover" src="img/1.jpg" alt="CCTV Setup">
+      <div class="p-6">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2">CCTV Setup</h3>
+        <p>
+          📷  CCTV up and monitorining your environment 
+        </p>
+      </div>
+  </div>
+</div>
+</section>
+
+<!-- FAQ Section -->
+<section id="faq" class="py-12 bg-[#0F172A]">
+  <div class="container mx-auto px-4">
+    <h2 class="text-center text-[40px] font-bold text-cyan-400 mb-8">Frequently Asked Questions</h2>
+    <div class="space-y-6">
+      <!-- Question 1 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(1)">
+          What services does Sovchi Technology provide? 
+          <span id="faq-icon-1" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-1" class="text-gray-300 hidden">
+          <strong>Sovchi Technology provides hardware installation services such as CCTV installation, solar panel setup, network installation, and more.</strong>
+        </p>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(2)">
+          How can I contact Sovchi Technology? 
+          <span id="faq-icon-2" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-2" class="text-gray-300 hidden">
+          <strong>You can contact us via phone at +234 805 902 3784 or email us at starapeman4life@gmail.com. Our working hours are Monday to Friday, 8:00 AM to 6:00 PM.</strong>
+        </p>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(3)">
+          Do you offer customized solutions? 
+          <span id="faq-icon-3" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-3" class="text-gray-300 hidden">
+          <strong>Yes, we provide tailored solutions to meet the unique needs of each client, whether for homes or businesses.</strong>
+        </p>
+      </div>
+
+      <!-- Question 4 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(4)">
+          What is your experience in the industry? 
+          <span id="faq-icon-4" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-4" class="text-gray-300 hidden">
+          <strong>Sovchi Technology has over 10 years of experience in hardware installation, ensuring top-notch service delivery.</strong>
+        </p>
+      </div>
+
+      <!-- Question 5 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(5)">
+          Do you provide after-sales support? 
+          <span id="faq-icon-5" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-5" class="text-gray-300 hidden">
+          <strong>Yes, we offer after-sales support to ensure customer satisfaction and address any issues that may arise.</strong>
+        </p>
+      </div>
+
+      <!-- Question 6 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(6)">
+          What areas do you serve? 
+          <span id="faq-icon-6" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-6" class="text-gray-300 hidden">
+          <strong>We serve clients across Nigeria, providing reliable hardware installation services for homes and businesses.</strong>
+        </p>
+      </div>
+
+      <!-- Question 7 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(7)">
+          How long does an installation take? 
+          <span id="faq-icon-7" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-7" class="text-gray-300 hidden">
+          <strong>The duration of an installation depends on the complexity of the project. Most installations are completed within 1-3 days.</strong>
+        </p>
+      </div>
+
+      <!-- Question 8 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(8)">
+          Do you offer warranties on your services? 
+          <span id="faq-icon-8" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-8" class="text-gray-300 hidden">
+          <strong>Yes, we provide warranties on our installations to ensure peace of mind for our clients.</strong>
+        </p>
+      </div>
+
+      <!-- Question 9 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(9)">
+          Can I request a quote online? 
+          <span id="faq-icon-9" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-9" class="text-gray-300 hidden">
+          <strong>Yes, you can request a quote through our website by filling out the "Request a Quote" form.</strong>
+        </p>
+      </div>
+
+      <!-- Question 10 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(10)">
+          What payment methods do you accept? 
+          <span id="faq-icon-10" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-10" class="text-gray-300 hidden">
+          <strong>We accept bank transfers, credit/debit cards, and cash payments.</strong>
+        </p>
+      </div>
+
+      <!-- Question 11 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(11)">
+          Can I reschedule my installation appointment? 
+          <span id="faq-icon-11" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-11" class="text-gray-300 hidden">
+          <strong>Yes, you can reschedule your appointment by contacting our support team at least 24 hours in advance.</strong>
+        </p>
+      </div>
+
+      <!-- Question 12 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(12)">
+          Do you provide training on installed systems? 
+          <span id="faq-icon-12" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-12" class="text-gray-300 hidden">
+          <strong>Yes, we provide training to help you understand and operate the installed systems effectively.</strong>
+        </p>
+      </div>
+
+      <!-- Question 13 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(13)">
+          Are your technicians certified? 
+          <span id="faq-icon-13" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-13" class="text-gray-300 hidden">
+          <strong>Yes, our technicians are certified professionals with extensive experience in hardware installation.</strong>
+        </p>
+      </div>
+
+      <!-- Question 14 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(14)">
+          Can I customize my installation package? 
+          <span id="faq-icon-14" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-14" class="text-gray-300 hidden">
+          <strong>Yes, we offer customizable installation packages to suit your specific needs and budget.</strong>
+        </p>
+      </div>
+
+      <!-- Question 15 -->
+      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
+        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(15)">
+          How do I provide feedback on your services? 
+          <span id="faq-icon-15" class="text-cyan-400">▼</span>
+        </h3>
+        <p id="faq-answer-15" class="text-gray-300 hidden">
+          <strong>You can provide feedback through our website's feedback form or by contacting our support team directly.</strong>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Request a Quote Section -->
+<section id="request-quote" class="py-12 bg-[#1E293B]">
+  <div class="container mx-auto px-4">
+    <h2 class="text-center text-[40px] font-bold text-cyan-400 mb-8">Request a Quote</h2>
+    <p class="text-center text-gray-300 mb-8">
+      Fill out the form below to request a quote for our hardware installation services. We'll get back to you promptly.
+    </p>
+    <form id="quoteForm" class="bg-[#0F172A] shadow-lg rounded-lg p-6 max-w-2xl mx-auto">
+      <div class="mb-4">
+        <label for="name" class="block text-gray-300 font-semibold mb-2">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name"
+          class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
+      </div>
+      <div class="mb-4">
+        <label for="email" class="block text-gray-300 font-semibold mb-2">Your Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email"
+          class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
+      </div>
+      <div class="mb-4">
+        <label for="phone" class="block text-gray-300 font-semibold mb-2">Your Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number"
+          class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
+      </div>
+      <div class="mb-4">
+        <label for="service" class="block text-gray-300 font-semibold mb-2">Service Required</label>
+        <select id="service" name="service"
+          class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500">
+          <option value="" disabled selected>Select a Service</option>
+          <option value="cctv">CCTV Installation</option>
+          <option value="solar">Solar Panel Installation</option>
+          <option value="network">Network Installation</option>
+          <option value="satellite">Satellite Installation</option>
+          <option value="electrical">Electrical Installation</option>
+          <option value="key">Key Programming</option>
+        </select>
+      </div>
+      <div class="mb-4">
+        <label for="message" class="block text-gray-300 font-semibold mb-2">Additional Details</label>
+        <textarea id="message" name="message" rows="4" placeholder="Provide any additional details"
+          class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500"></textarea>
+      </div>
+      <button type="submit"
+        class="bg-cyan-500 text-white px-6 py-2 rounded-lg hover:bg-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-400 w-full">
+        Submit Request
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- Contact Us -->
+<section id="contact-form" class="py-12 bg-[#1E293B]">
+  <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+    <!-- Contact Form -->
+    <div class="bg-[#0F172A] shadow-lg rounded-lg p-6">
+      <h2 class="text-center text-[30px] font-bold text-cyan-400 mb-6">Get in Touch</h2>
+      <form id="contactForm">
+        <div class="mb-4">
+          <label for="name" class="block text-gray-300 font-semibold mb-2">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your Name"
+            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
+          <p id="name-error" class="text-red-500 text-sm hidden">Name is required.</p>
+        </div>
+
+        <div class="mb-4">
+          <label for="email" class="block text-gray-300 font-semibold mb-2">Email</label>
+          <input type="email" id="email" name="email" placeholder="Your Email"
+            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
+          <p id="email-error" class="text-red-500 text-sm hidden">Valid email is required.</p>
+        </div>
+
+        <div class="mb-4">
+          <label for="phone" class="block text-gray-300 font-semibold mb-2">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="Your Phone Number"
+            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
+          <p id="phone-error" class="text-red-500 text-sm hidden">Phone number is required.</p>
+        </div>
+
+        <div class="mb-4">
+          <label for="message" class="block text-gray-300 font-semibold mb-2">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Your Message"
+            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500"></textarea>
+          <p id="message-error" class="text-red-500 text-sm hidden">Message is required.</p>
+        </div>
+
+        <button type="submit"
+          class="bg-cyan-500 text-white px-6 py-2 rounded-lg hover:bg-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-400 w-full">
+          Send Message
+        </button>
+      </form>
+    </div>
+
+    <!-- Contact Details -->
+    <div class="text-gray-300">
+      <h3 class="text-[30px] font-bold mb-4 text-cyan-400">Contact Information</h3>
+      <p class="mb-4">
+        Reach out to us via phone or email. We're here to assist you!
+      </p>
+      <div class="mb-4">
+        <p class="font-semibold">Phone:</p>
+        <a href="tel:+2348059023784" class="text-cyan-400 hover:underline block">
+          +234 805 902 3784
+        </a>
+        <a href="tel:+2347035509304" class="text-cyan-400 hover:underline block">
+          +234 703 550 9304
+        </a>
+      </div>
+      <div class="mb-4">
+        <p class="font-semibold">Email:</p>
+        <a href="mailto:starapeman4life@gmail.com" class="text-cyan-400 hover:underline">
+          starapeman4life@gmail.com
+        </a>
+      </div>
+      <div class="mb-4">
+        <p class="font-semibold">Working Hours:</p>
+        <p class="text-gray-400">Monday - Friday: 8:00 AM - 6:00 PM</p>
+        <p class="text-gray-400">Saturday: 9:00 AM - 4:00 PM</p>
+        <p class="text-gray-400">Sunday: Closed</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-[#0F172A] text-gray-300 py-8">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- About Section -->
+      <div>
+        <h3 class="text-lg font-bold text-cyan-400 mb-4">About Sovchi Technology</h3>
+        <p class="text-gray-400">
+          Sovchi Technology provides reliable hardware installation services for homes and businesses. Your satisfaction is our priority.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-lg font-bold text-cyan-400 mb-4">Quick Links</h3>
+        <ul class="space-y-2">
+          <li><a href="#hero" class="hover:text-cyan-400">Home</a></li>
+          <li><a href="#about" class="hover:text-cyan-400">About Us</a></li>
+          <li><a href="#services" class="hover:text-cyan-400">Our Services</a></li>
+          <li><a href="#testimonials" class="hover:text-cyan-400">Testimonials</a></li>
+          <li><a href="#faq" class="hover:text-cyan-400">FAQ</a></li>
+          <li><a href="#request-quote" class="hover:text-cyan-400">Request a Quote</a></li>
+          <li><a href="#contact-form" class="hover:text-cyan-400">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="text-lg font-bold text-cyan-400 mb-4">Contact Us</h3>
+        <p class="text-gray-400">Phone: <a href="tel:+2348059023784" class="hover:text-cyan-400">+234 805 902 3784</a></p>
+        <p class="text-gray-400">Phone: <a href="tel:+2347035509304" class="hover:text-cyan-400">+234 703 550 9304</a></p>
+        <p class="text-gray-400">Email: <a href="mailto:starapeman4life@gmail.com" class="hover:text-cyan-400">starapeman4life@gmail.com</a></p>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="mt-8 text-center text-gray-500 border-t border-gray-700 pt-4">
+      <p>&copy; 2025 Sovchi Technology. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
