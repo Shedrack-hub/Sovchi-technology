@@ -1,3 +1,30 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+@import "tailwindcss";
+
+/* Your custom CSS starts below */
+
+/* Example */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050505;
+    color: #d4d4d8;
+    overflow-x: hidden;
+    font-family: "Manrope", sans-serif;
+}
+
+::selection {
+    background: #10b981;
+    color: #000;
+}
+
+img {
+    user-select: none;
+    -webkit-user-drag: none;
+}

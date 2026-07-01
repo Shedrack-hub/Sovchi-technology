@@ -1,834 +1,3422 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hardware Installation Services</title>
-  <link rel="stylesheet" href="./src/output.css" />
-  <script src="script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sovchi Technology | CCTV • Solar • Networking • Smart Security</title>
+
+    <meta name="description" content="Professional CCTV installation, solar energy, networking, electrical installation and smart security solutions across Nigeria.">
+    <meta name="keywords" content="CCTV, Solar Installation, Networking, Electrical Installation, Smart Security, Nigeria">
+    <meta name="author" content="Sovchi Technology">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Sovchi Technology">
+    <meta property="og:description" content="Technology That Protects, Powers & Connects.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/preview.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.png">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ========================= -->
+    <!-- CSS (EXTERNAL ONLY) -->
+    <!-- ========================= -->
+
+    <!-- Your compiled Tailwind CSS -->
+    <link rel="stylesheet" href="./src/output.css">
+
+    <!-- Optional custom CSS (if you use it separately) -->
+    <!-- <link rel="stylesheet" href="src/style.css"> -->
+
+    <!-- ========================= -->
+    <!-- LIBRARIES (NO LOGIC) -->
+    <!-- ========================= -->
+
+    <!-- AOS Animation CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- ========================= -->
+    <!-- TAILWIND CONFIG (NO BODY JS) -->
+    <!-- ========================= -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Manrope', 'sans-serif']
+                    },
+                    colors: {
+                        primary: "#10B981",
+                        secondary: "#F59E0B",
+                        dark: "#050505",
+                        surface: "#111111",
+                        border: "#202020"
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body class="bg-[#0F172A] text-gray-100">
-<header class="flex justify-between items-center px-6 py-4 bg-[#1E293B] shadow-md">
-  <!-- Logo -->
-  <div>
-    <img src="img/logo.png" alt="Sovchi Technology Logo" width="100" height="70" />
-  </div>
+<body class="bg-dark text-zinc-300 font-sans overflow-x-hidden selection:bg-emerald-500 selection:text-black">
 
-  <!-- Navigation Links -->
-  <nav class="hidden md:flex gap-8 font-bold text-lg text-white">
-    <a href="#hero" class="hover:text-cyan-400 transition-colors duration-300">Home</a>
-    <a href="#about" class="hover:text-cyan-400 transition-colors duration-300">About Us</a>
-    <a href="#services" class="hover:text-cyan-400 transition-colors duration-300">Our Services</a>
-    <a href="#testimonials" class="hover:text-cyan-400 transition-colors duration-300">Testimonials</a>
-    <a href="#faq" class="hover:text-cyan-400 transition-colors duration-300">FAQ</a>
-    <a href="#request-quote" class="hover:text-cyan-400 transition-colors duration-300">Request a Quote</a>
-    <a href="#contact-form" class="hover:text-cyan-400 transition-colors duration-300">Contact Us</a>
-  </nav>
+   
+    <!-- HEADER  -->
+<header
+        id="header"
+        class="fixed top-0 left-0 w-full z-50 transition-all duration-500">
 
-  <!-- Mobile Menu Button -->
-  <button class="md:hidden text-2xl text-white" id="menu-toggle">☰</button>
+        <nav class="max-w-7xl mx-auto px-6 lg:px-8">
 
-  <!-- Mobile Menu -->
-  <div id="mobile-menu" class="hidden absolute top-16 left-0 w-full bg-[#1E293B] shadow-lg">
-    <nav class="flex flex-col gap-4 p-4 font-bold text-lg text-white">
-      <a href="#hero" class="hover:text-cyan-400 transition-colors duration-300">Home</a>
-      <a href="#about" class="hover:text-cyan-400 transition-colors duration-300">About Us</a>
-      <a href="#services" class="hover:text-cyan-400 transition-colors duration-300">Our Services</a>
-      <a href="#testimonials" class="hover:text-cyan-400 transition-colors duration-300">Testimonials</a>
-      <a href="#faq" class="hover:text-cyan-400 transition-colors duration-300">FAQ</a>
-      <a href="#request-quote" class="hover:text-cyan-400 transition-colors duration-300">Request a Quote</a>
-      <a href="#contact-form" class="hover:text-cyan-400 transition-colors duration-300">Contact Us</a>
-    </nav>
-  </div>
+            <div
+                class="mt-5 flex items-center justify-between rounded-2xl border border-zinc-800/70 bg-black/70 backdrop-blur-xl px-6 py-4">
+
+                <!-- Logo -->
+
+                <a
+                    href="#home"
+                    class="flex items-center gap-3">
+
+                    <div
+                        class="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-500">
+
+                        <i
+                            data-lucide="shield-check"
+                            class="h-6 w-6 text-black"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h1
+                            class="text-xl font-extrabold tracking-wide text-emerald-500">
+
+                            SOVCHI
+
+                        </h1>
+
+                        <p
+                            class="text-xs uppercase tracking-[0.35em] text-zinc-500">
+
+                            TECHNOLOGY
+
+                        </p>
+
+                    </div>
+
+                </a>
+
+                <!-- Desktop Navigation -->
+
+                <ul
+                    class="hidden items-center gap-10 lg:flex">
+
+                    <li>
+                        <a href="#home"
+                           class="transition hover:text-emerald-400">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#about"
+                           class="transition hover:text-emerald-400">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#services"
+                           class="transition hover:text-emerald-400">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#portfolio"
+                           class="transition hover:text-emerald-400">
+                            Portfolio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#testimonials"
+                           class="transition hover:text-emerald-400">
+                            Testimonials
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#faq"
+                           class="transition hover:text-emerald-400">
+                            FAQ
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact"
+                           class="transition hover:text-emerald-400">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- Right Side -->
+
+                <div
+                    class="hidden items-center gap-4 lg:flex">
+
+                    <a
+                        href="#contact"
+                        class="rounded-xl bg-emerald-500 px-6 py-3 font-bold text-black transition hover:scale-105 hover:bg-emerald-400">
+
+                        Get Quote
+
+                    </a>
+
+                </div>
+
+                <!-- Mobile Menu Button -->
+
+                <button
+                    id="menuBtn"
+                    class="flex h-12 w-12 items-center justify-center rounded-xl border border-zinc-800 bg-zinc-900 lg:hidden">
+
+                    <i
+                        data-lucide="menu"
+                        class="h-6 w-6 text-emerald-500"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+        <!-- Mobile Menu -->
+
+<div
+    id="mobileMenu"
+    class="hidden lg:hidden bg-[#090909]/95 backdrop-blur-2xl border-t border-zinc-800">
+
+    <div class="max-w-7xl mx-auto px-6 py-6">
+
+        <ul class="flex flex-col gap-6">
+
+            <li>
+                <a href="#home" class="mobile-link text-zinc-300 hover:text-emerald-400 transition">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#about" class="mobile-link text-zinc-300 hover:text-emerald-400 transition">
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="#services" class="mobile-link text-zinc-300 hover:text-emerald-400 transition">
+                    Services
+                </a>
+            </li>
+
+            <li>
+                <a href="#portfolio" class="mobile-link text-zinc-300 hover:text-emerald-400 transition">
+                    Portfolio
+                </a>
+            </li>
+
+            <li>
+                <a href="#contact" class="mobile-link text-zinc-300 hover:text-emerald-400 transition">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+        <a
+            href="#contact"
+            class="mt-8 block text-center px-6 py-4 rounded-xl bg-emerald-500 text-black font-bold">
+
+            Get Free Quote
+
+        </a>
+
+    </div>
+</div>
+
 </header>
 
-<!-- Hero Section -->
-  <section id="hero" class="h-[50vh] bg-[#020617] flex flex-col justify-center items-center text-center px-4">
-    <h1 class="text-cyan-400 text-[40px] font-bold">Sovchi Technology</h1>
-    <p class="text-slate-300 text-[20px] mt-2">
-      "Fast, reliable, and affordable hardware installation services for homes & businesses. Get in touch today!"
-    </p>
-    <a href="#contact-form"
-      class="bg-cyan-500 text-white px-6 py-2 rounded-lg mt-4 hover:bg-cyan-600 focus:outline-none focus:ring-2 focus:ring-white">
-      Call Us Now
-    </a>
-  </section>
 
-  <!-- About Us -->
-  <section id="about" class="py-12 px-4 bg-[#1E293B]">
-    <h1 class="text-center text-[40px] font-bold mb-8 text-white">Who We Are</h1>
-    <div class="flex flex-col md:flex-row items-center gap-8">
-      <img class="w-full md:w-[45%] rounded-lg shadow-lg" src="img/abt.png" alt="About Us Image" />
-      <article class="w-full md:w-[45%] text-slate-300 leading-relaxed">
-        <p class="mb-4 text-[20px] font-semibold text-cyan-400">About Sovchi Technology</p>
-        <p>
-          Sovchi Technology is a hardware installation company that provides installation services for homes and
-          businesses. We have been in the industry for over 10 years and have a team of experienced professionals who
-          are dedicated to providing quality services to our clients. Our goal is to help our clients get the most out
-          of their hardware by providing them with reliable installation services that are tailored to their needs.
-        </p>
-      </article>
+<!-- HERO SECTION -->
+<section
+    id="home"
+    class="relative flex min-h-screen items-center overflow-hidden bg-[#050505] pt-32">
+
+    <!-- Background Glow -->
+
+    <div
+        class="absolute -left-40 -top-40 h-[500px] w-[500px] rounded-full bg-emerald-500/10 blur-[180px]">
     </div>
 
-    <!-- Why Choose Us -->
-    <div class="mt-12">
-      <h2 class="text-center text-[30px] font-bold text-white mb-8">Why Choose Us</h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <div class="bg-[#0F172A] text-white p-6 rounded-lg shadow-lg">
-          <h3 class="text-[20px] font-bold mb-4">💼 Experienced Professionals</h3>
-          <p class="text-slate-300">
-            Our team has over 10 years of experience in hardware installation, ensuring top-notch service delivery.
-          </p>
+    <div
+        class="absolute bottom-0 right-0 h-[600px] w-[600px] rounded-full bg-amber-500/10 blur-[220px]">
+    </div>
+
+    <!-- Grid Background -->
+
+    <div
+        class="absolute inset-0 opacity-[0.03]"
+        style="
+            background-image:
+            linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px);
+            background-size:60px 60px;">
+    </div>
+
+    <div class="relative z-10 mx-auto max-w-7xl px-6 lg:px-8">
+
+        <div class="grid items-center gap-16 lg:grid-cols-2">
+
+            <!-- LEFT CONTENT -->
+
+            <div data-aos="fade-right">
+
+                <span
+                    class="inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-5 py-2 text-sm font-medium text-emerald-400">
+
+                    <i
+                        data-lucide="shield-check"
+                        class="h-4 w-4"></i>
+
+                    Trusted Technology Partner
+
+                </span>
+
+                <h1
+                    class="mt-8 text-5xl font-extrabold leading-tight text-zinc-100 md:text-6xl xl:text-7xl">
+
+                    Technology That
+
+                    <span class="text-emerald-500">
+                        Protects
+                    </span>
+
+                    ,
+
+                    <br>
+
+                    Powers &
+
+                    <span class="text-amber-500">
+                        Connects
+                    </span>
+
+                </h1>
+
+                <p
+                    class="mt-8 max-w-xl text-lg leading-9 text-zinc-400">
+
+                    Sovchi Technology delivers premium CCTV installation,
+                    solar energy systems, networking infrastructure,
+                    smart access control, electrical installations,
+                    and technology solutions for homes and businesses.
+
+                </p>
+
+                <!-- Buttons -->
+
+                <div
+                    class="mt-10 flex flex-wrap gap-5">
+
+                    <a
+                        href="#contact"
+                        class="rounded-xl bg-emerald-500 px-8 py-4 font-bold text-black transition duration-300 hover:scale-105 hover:bg-emerald-400">
+
+                        Get Free Quote
+
+                    </a>
+
+                    <a
+                        href="#portfolio"
+                        class="rounded-xl border border-zinc-700 px-8 py-4 text-zinc-300 transition duration-300 hover:border-emerald-500 hover:text-emerald-400">
+
+                        View Projects
+
+                    </a>
+
+                </div>
+
+                <!-- Stats -->
+
+                <div
+                    class="mt-16 grid grid-cols-3 gap-8">
+
+                    <div>
+
+                        <h3
+                            class="counter text-4xl font-black text-emerald-500"
+                            data-target="500">
+
+                            0+
+
+                        </h3>
+
+                        <p
+                            class="mt-2 text-zinc-500">
+
+                            Projects
+
+                        </p>
+
+                    </div>
+
+                    <div>
+
+                        <h3
+                            class="counter text-4xl font-black text-amber-500"
+                            data-target="300">
+
+                            0+
+
+                        </h3>
+
+                        <p
+                            class="mt-2 text-zinc-500">
+
+                            Clients
+
+                        </p>
+
+                    </div>
+
+                    <div>
+
+                        <h3
+                            class="text-4xl font-black text-emerald-500">
+
+                            24/7
+
+                        </h3>
+
+                        <p
+                            class="mt-2 text-zinc-500">
+
+                            Support
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT IMAGE -->
+
+            <div
+                class="relative"
+                data-aos="fade-left">
+
+                <!-- Main Image -->
+
+                <div
+                    class="overflow-hidden rounded-[36px] border border-zinc-800 shadow-2xl">
+
+                    <img
+                        src="img/abt.png"
+                        alt="Sovchi Technology"
+                        loading="lazy"
+                        class="h-[650px] w-full object-cover transition duration-700 hover:scale-105">
+
+                </div>
+
+                <!-- Security Card -->
+
+                <div
+                    class="absolute left-0 top-10 rounded-3xl border border-zinc-800 bg-black/70 p-6 backdrop-blur-xl">
+
+                    <div class="flex items-center gap-4">
+
+                        <div
+                            class="flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-500">
+
+                            <i
+                                data-lucide="shield"
+                                class="text-black"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h4
+                                class="font-bold text-zinc-100">
+
+                                Smart Security
+
+                            </h4>
+
+                            <p
+                                class="text-sm text-zinc-500">
+
+                                CCTV & Access Control
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Solar Card -->
+
+                <div
+                    class="absolute bottom-10 right-0 rounded-3xl border border-zinc-800 bg-black/70 p-6 backdrop-blur-xl">
+
+                    <div class="flex items-center gap-4">
+
+                        <div
+                            class="flex h-14 w-14 items-center justify-center rounded-2xl bg-amber-500">
+
+                            <i
+                                data-lucide="sun"
+                                class="text-black"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h4
+                                class="font-bold text-zinc-100">
+
+                                Solar Energy
+
+                            </h4>
+
+                            <p
+                                class="text-sm text-zinc-500">
+
+                                Reliable Power Systems
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
         </div>
 
-        <div class="bg-[#0F172A] text-white p-6 rounded-lg shadow-lg">
-          <h3 class="text-[20px] font-bold mb-4">⚙️ Tailored Solutions</h3>
-          <p class="text-slate-300">
-            We provide customized solutions to meet the unique needs of each client, whether for homes or businesses.
-          </p>
-        </div>
-
-        <div class="bg-[#0F172A] text-white p-6 rounded-lg shadow-lg">
-          <h3 class="text-[20px] font-bold mb-4">🔒 Reliable and Secure</h3>
-          <p class="text-slate-300">
-            We prioritize reliability and security in all our installations, giving you peace of mind.
-          </p>
-        </div>
-
-        <div class="bg-[#0F172A] text-white p-6 rounded-lg shadow-lg">
-          <h3 class="text-[20px] font-bold mb-4">📞 Excellent Support</h3>
-          <p class="text-slate-300">
-            Our customer support team is always available to assist you with any inquiries or issues.
-          </p>
-        </div>
-
-        <div class="bg-[#0F172A] text-white p-6 rounded-lg shadow-lg">
-          <h3 class="text-[20px] font-bold mb-4">💡 Innovative Solutions</h3>
-          <p class="text-slate-300">
-            We stay updated with the latest technology trends to provide innovative and efficient solutions.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Our Services -->
-  <section id="services" class="py-12 px-4 bg-[#0F172A]">
-  <h2 class="text-center text-[40px] font-bold text-cyan-400 mb-8">Our Services</h2>
-  <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-    
-    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-      <img src="img/cctv.jpg" alt="CCTV Installation" class="w-full h-[200px] object-cover">
-      <div class="p-6">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2">CCTV Installation</h3>
-        <p class="text-gray-300">
-          📷 Mobile phone integration, remote access, and security upgrades for your home or business.
-        </p>
-      </div>
-    </div>
-    
-    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-      <img src="img/solar.jpg" alt="Solar Panel Installation" class="w-full h-[200px] object-cover">
-      <div class="p-6">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2">Solar Panel Installation</h3>
-        <p class="text-gray-300">
-          🔋 Reliable power solutions for homes and businesses with solar panels and inverters.
-        </p>
-      </div>
     </div>
 
-    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-      <img src="img/internal.jpg" alt="Network Installation" class="w-full h-[200px] object-cover">
-      <div class="p-6">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2">Internal Network Installation</h3>
-        <p class="text-gray-300">
-          🌐 Wi-Fi setup, LAN networking, and internal connectivity for seamless communication.
-        </p>
-      </div>
-    </div>
-
-    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-      <img src="img/dstv.jpg" alt="Satellite Installation" class="w-full h-[200px] object-cover">
-      <div class="p-6">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2">DSTV & Satellite Installation</h3>
-        <p class="text-gray-300">
-          📡 Setup for DSTV, MyTV, TSTV, and Free-to-Air services for your entertainment needs.
-        </p>
-      </div>
-    </div>
-
-    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-      <img src="img/electr.jpg" alt="Electrical Installation" class="w-full h-[200px] object-cover">
-      <div class="p-6">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2">Electrical Installation</h3>
-        <p class="text-gray-300">
-          ⚡ General wiring, power supply systems, and maintenance for homes and offices.
-        </p>
-      </div>
-    </div>
-
-    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-      <img src="img/key.jpg" alt="Key Programming" class="w-full h-[200px] object-cover">
-      <div class="p-6">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2">Door Card Key & Programming</h3>
-        <p class="text-gray-300">
-          🔑 Smart key solutions, access control, and advanced security systems for your property.
-        </p>
-      </div>
-    </div>
-    
-    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-      <img src="img/bet9ja.jpg" alt="Bet9ja Setup" class="w-full h-[200px] object-cover">
-      <div class="p-6">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2">Bet9ja Setup</h3>
-        <p class="text-gray-300">
-          🎲 Complete setup for Bet9ja shops, including hardware, software, and network configuration.
-        </p>
-      </div>
-    </div>
-    
-    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-      <img src="img/cbt.jpg" alt="CBT Setup" class="w-full h-[200px] object-cover">
-      <div class="p-6">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2">CBT Setup</h3>
-        <p class="text-gray-300">
-          💻 Setup and configuration of Computer-Based Test (CBT) centers for exams and training.
-        </p>
-      </div>
-    </div>
-  </div>
 </section>
 
-<!-- Testimonials -->
-<section id="testimonials" class="bg-[#0F172A] py-12">
-  <h2 class="text-center text-[40px] font-bold text-cyan-400 mb-8">What Our Customers Say</h2>
-  <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-4">
-    
-    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
-      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="img/esc.jpg" alt="John Doe">
-      <h3 class="text-lg font-bold text-cyan-400">John Doe</h3>
-      <p class="text-sm text-gray-400 mb-4">CEO, Excalde Hotel, Aba</p>
-      <div class="flex justify-center mb-4">
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-gray-500 text-xl">★</span>
-      </div>
-      <p class="text-gray-300 text-sm leading-relaxed">
-        "Sovchi Technology has been a game-changer for me. Their services are top-notch!"
-      </p>
+
+<!-- WHY TRUST US -->
+<section
+    id="trust"
+    class="relative py-28 bg-[#090909] overflow-hidden">
+
+    <!-- Background Glow -->
+
+    <div
+        class="absolute left-1/2 top-0 -translate-x-1/2 w-[500px] h-[500px] rounded-full bg-emerald-500/10 blur-[200px]">
     </div>
 
-    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
-      <!-- Company Logo or Image -->
-      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="img/company-logo.jpg" alt="Company Logo">
-    
-      <!-- Company Name -->
-      <h3 class="text-lg font-bold text-cyan-400">Tech Solutions Inc.</h3>
-    
-      <!-- Address -->
-      <p class="text-sm text-gray-400 mb-4">123 Tech Street, Silicon Valley, CA</p>
-    
-      <!-- Rating -->
-      <div class="flex justify-center mb-4">
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-gray-500 text-xl">★</span>
-      </div>
-    
-      <!-- Testimonial Text -->
-      <p class="text-gray-300 text-sm leading-relaxed">
-        "Tech Solutions Inc. provided exceptional service. Their team was professional, efficient, and delivered beyond our expectations. Highly recommended!"
-      </p>
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-8">
+
+        <!-- Heading -->
+
+        <div
+            class="max-w-3xl mx-auto text-center"
+            data-aos="fade-up">
+
+            <span
+                class="inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-5 py-2 text-emerald-400">
+
+                <i data-lucide="award" class="w-4 h-4"></i>
+
+                WHY TRUST SOVCHI
+
+            </span>
+
+            <h2
+                class="mt-8 text-4xl md:text-5xl xl:text-6xl font-extrabold text-zinc-100">
+
+                Trusted Technology Experts
+
+            </h2>
+
+            <p
+                class="mt-6 text-lg leading-8 text-zinc-400">
+
+                We combine experience, quality equipment and professional
+                workmanship to deliver technology solutions that are secure,
+                reliable and built to last.
+
+            </p>
+
+        </div>
+
+        <!-- Cards -->
+
+        <div
+            class="grid gap-8 mt-20 md:grid-cols-2 xl:grid-cols-4">
+
+            <!-- Card -->
+
+            <div
+                class="rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-8 text-center hover:border-emerald-500 transition duration-500 hover:-translate-y-2"
+                data-aos="fade-up">
+
+                <div
+                    class="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-500/10">
+
+                    <i
+                        data-lucide="briefcase-business"
+                        class="w-8 h-8 text-emerald-500">
+                    </i>
+
+                </div>
+
+                <h3
+                    class="mt-8 text-5xl font-black text-emerald-500 counter"
+                    data-target="500">
+
+                    0+
+
+                </h3>
+
+                <p
+                    class="mt-3 text-zinc-500">
+
+                    Successful Projects
+
+                </p>
+
+            </div>
+
+            <!-- Card -->
+
+            <div
+                class="rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-8 text-center hover:border-amber-500 transition duration-500 hover:-translate-y-2"
+                data-aos="fade-up"
+                data-aos-delay="100">
+
+                <div
+                    class="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-500/10">
+
+                    <i
+                        data-lucide="users"
+                        class="w-8 h-8 text-amber-500">
+                    </i>
+
+                </div>
+
+                <h3
+                    class="mt-8 text-5xl font-black text-amber-500 counter"
+                    data-target="300">
+
+                    0+
+
+                </h3>
+
+                <p
+                    class="mt-3 text-zinc-500">
+
+                    Happy Clients
+
+                </p>
+
+            </div>
+
+            <!-- Card -->
+
+            <div
+                class="rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-8 text-center hover:border-emerald-500 transition duration-500 hover:-translate-y-2"
+                data-aos="fade-up"
+                data-aos-delay="200">
+
+                <div
+                    class="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-500/10">
+
+                    <i
+                        data-lucide="badge-check"
+                        class="w-8 h-8 text-emerald-500">
+                    </i>
+
+                </div>
+
+                <h3
+                    class="mt-8 text-5xl font-black text-emerald-500">
+
+                    10+
+
+                </h3>
+
+                <p
+                    class="mt-3 text-zinc-500">
+
+                    Years Experience
+
+                </p>
+
+            </div>
+
+            <!-- Card -->
+
+            <div
+                class="rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-8 text-center hover:border-amber-500 transition duration-500 hover:-translate-y-2"
+                data-aos="fade-up"
+                data-aos-delay="300">
+
+                <div
+                    class="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-500/10">
+
+                    <i
+                        data-lucide="headset"
+                        class="w-8 h-8 text-amber-500">
+                    </i>
+
+                </div>
+
+                <h3
+                    class="mt-8 text-5xl font-black text-amber-500">
+
+                    24/7
+
+                </h3>
+
+                <p
+                    class="mt-3 text-zinc-500">
+
+                    Customer Support
+
+                </p>
+
+            </div>
+
+        </div>
+
     </div>
 
-    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
-      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
-      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
-      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
-      <div class="flex justify-center mb-4">
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-      </div>
-      <p class="text-gray-300 text-sm leading-relaxed">
-        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
-      </p>
-    </div>
-
-    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
-      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
-      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
-      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
-      <div class="flex justify-center mb-4">
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-      </div>
-      <p class="text-gray-300 text-sm leading-relaxed">
-        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
-      </p>
-    </div>
-
-    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
-      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
-      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
-      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
-      <div class="flex justify-center mb-4">
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-      </div>
-      <p class="text-gray-300 text-sm leading-relaxed">
-        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
-      </p>
-    </div>
-
-    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
-      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
-      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
-      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
-      <div class="flex justify-center mb-4">
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-      </div>
-      <p class="text-gray-300 text-sm leading-relaxed">
-        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
-      </p>
-    </div>
-
-    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
-      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
-      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
-      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
-      <div class="flex justify-center mb-4">
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-      </div>
-      <p class="text-gray-300 text-sm leading-relaxed">
-        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
-      </p>
-    </div>
-
-    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
-      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
-      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
-      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
-      <div class="flex justify-center mb-4">
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-      </div>
-      <p class="text-gray-300 text-sm leading-relaxed">
-        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
-      </p>
-    </div>
-
-    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
-      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
-      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
-      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
-      <div class="flex justify-center mb-4">
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-      </div>
-      <p class="text-gray-300 text-sm leading-relaxed">
-        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
-      </p>
-    </div>
-
-    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
-      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer2.jpg" alt="Jane Smith">
-      <h3 class="text-lg font-bold text-cyan-400">Jane Smith</h3>
-      <p class="text-sm text-gray-400 mb-4">Manager, Bass Communication</p>
-      <div class="flex justify-center mb-4">
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-      </div>
-      <p class="text-gray-300 text-sm leading-relaxed">
-        "Amazing! The team from Sovchi Technology was professional, efficient, and answered all my questions."
-      </p>
-    </div>
-
-    <div class="bg-[#1E293B] shadow-lg rounded-lg p-6 text-center">
-      <img class="w-16 h-16 rounded-full mx-auto mb-4" src="images/customer3.jpg" alt="Michael Johnson">
-      <h3 class="text-lg font-bold text-cyan-400">Michael Johnson</h3>
-      <p class="text-sm text-gray-400 mb-4">Owner, Tech Solutions</p>
-      <div class="flex justify-center mb-4">
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-yellow-500 text-xl">★</span>
-        <span class="text-gray-500 text-xl">★</span>
-      </div>
-      <p class="text-gray-300 text-sm leading-relaxed">
-        "Their attention to detail and commitment to quality is unmatched. Highly recommend!"
-      </p>
-    </div>
-  </div>
 </section>
 
-<!-- Feedback Section -->
-<section id="feedback" class="py-12 bg-[#1E293B]">
-  <div class="container mx-auto px-4">
-    <h2 class="text-center text-[40px] font-bold text-cyan-400 mb-8">We Value Your Feedback</h2>
-    <p class="text-center text-slate-300 mb-8">
-      Share your experience with Sovchi Technology or let us know how we can improve.
-    </p>
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-      <!-- Feedback Form -->
-      <form id="feedbackForm" class="bg-[#0F172A] shadow-lg rounded-lg p-6">
-        <h3 class="text-center text-[30px] font-bold text-cyan-400 mb-6">Send Us Your Feedback</h3>
-        <div class="mb-4">
-          <label for="user-name" class="block text-gray-300 font-semibold mb-2">Your Name</label>
-          <input type="text" id="user-name" name="user-name" placeholder="Enter your name"
-            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
-          <p id="name-error" class="text-red-500 text-sm hidden">Name is required.</p>
-        </div>
-        <div class="mb-4">
-          <label for="user-email" class="block text-gray-300 font-semibold mb-2">Your Email</label>
-          <input type="email" id="user-email" name="user-email" placeholder="Enter your email"
-            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
-          <p id="email-error" class="text-red-500 text-sm hidden">Valid email is required.</p>
-        </div>
-        <div class="mb-4">
-          <label for="user-feedback" class="block text-gray-300 font-semibold mb-2">Your Feedback</label>
-          <textarea id="user-feedback" name="user-feedback" rows="4" placeholder="Share your thoughts"
-            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500"></textarea>
-          <p id="feedback-error" class="text-red-500 text-sm hidden">Feedback is required.</p>
-        </div>
-        <button type="submit"
-          class="bg-cyan-500 text-white px-6 py-2 rounded-lg hover:bg-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-400 w-full">
-          Submit Feedback
-        </button>
-        <p id="success-message" class="text-green-500 text-sm mt-4 hidden">Thank you for your feedback!</p>
-      </form>
 
-      <!-- Feedback Highlights -->
-      <div class="text-gray-300">
-        <h3 class="text-[30px] font-bold text-cyan-400 mb-6">Why Your Feedback Matters</h3>
-        <p class="mb-4">
-          At Sovchi Technology, we strive to improve our services based on your valuable input. Your feedback helps us
-          grow and serve you better.
-        </p>
-        <div class="bg-[#0F172A] p-4 rounded-lg shadow-lg mb-4">
-          <h4 class="text-cyan-400 font-bold mb-2">💡 Innovative Solutions</h4>
-          <p class="text-slate-300">
-            Your suggestions inspire us to develop cutting-edge solutions tailored to your needs.
-          </p>
-        </div>
-        <div class="bg-[#0F172A] p-4 rounded-lg shadow-lg mb-4">
-          <h4 class="text-cyan-400 font-bold mb-2">📞 Excellent Support</h4>
-          <p class="text-slate-300">
-            We use your feedback to enhance our customer support and ensure your satisfaction.
-          </p>
-        </div>
-        <div class="bg-[#0F172A] p-4 rounded-lg shadow-lg">
-          <h4 class="text-cyan-400 font-bold mb-2">🔒 Reliable Services</h4>
-          <p class="text-slate-300">
-            Your trust motivates us to maintain the highest standards of reliability and security.
-          </p>
-        </div>
-      </div>
+<!-- ABOUT US -->
+<section
+    id="about"
+    class="relative py-28 bg-[#050505] overflow-hidden">
+
+    <!-- Background Glow -->
+
+    <div
+        class="absolute -left-40 top-20 w-[500px] h-[500px] rounded-full bg-emerald-500/10 blur-[180px]">
     </div>
-  </div>
+
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-8">
+
+        <div class="grid lg:grid-cols-2 gap-16 xl:gap-24 items-center">
+
+            <!-- LEFT IMAGE -->
+
+            <div
+                class="relative"
+                data-aos="fade-right">
+
+                <!-- Main Image -->
+
+                <div
+                    class="overflow-hidden rounded-[36px] border border-zinc-800">
+
+                    <img
+                        src="img/abt.png"
+                        alt="Sovchi Technology Team"
+                        loading="lazy"
+                        class="w-full h-[650px] object-cover transition duration-700 hover:scale-105">
+
+                </div>
+
+                <!-- Floating Experience Card -->
+
+                <div
+                    class="absolute -right-6 bottom-8 rounded-3xl border border-zinc-800 bg-black/70 backdrop-blur-xl p-6">
+
+                    <h3
+                        class="text-5xl font-black text-emerald-500">
+
+                        10+
+
+                    </h3>
+
+                    <p
+                        class="mt-2 text-zinc-400">
+
+                        Years of Experience
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT CONTENT -->
+
+            <div data-aos="fade-left">
+
+                <span
+                    class="inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-5 py-2 text-sm font-medium text-emerald-400">
+
+                    <i data-lucide="building-2" class="w-4 h-4"></i>
+
+                    ABOUT SOVCHI TECHNOLOGY
+
+                </span>
+
+                <h2
+                    class="mt-8 text-4xl md:text-5xl xl:text-6xl font-extrabold leading-tight text-zinc-100">
+
+                    Delivering Reliable Technology Solutions Across Nigeria
+
+                </h2>
+
+                <p
+                    class="mt-8 text-lg leading-9 text-zinc-400">
+
+                    Sovchi Technology specializes in delivering modern
+                    technology solutions that improve security,
+                    connectivity, and energy efficiency for homes,
+                    businesses, schools, and organizations.
+
+                </p>
+
+                <p
+                    class="mt-6 text-zinc-500 leading-9">
+
+                    Our services include CCTV surveillance, solar power
+                    installation, networking, electrical systems,
+                    smart access control, DSTV installation, and CBT
+                    centre setup. Every project is completed with
+                    quality workmanship, premium equipment, and
+                    dependable after-sales support.
+
+                </p>
+
+                <!-- Features -->
+
+                <div
+                    class="grid sm:grid-cols-2 gap-6 mt-12">
+
+                    <!-- Feature -->
+
+                    <div
+                        class="rounded-2xl border border-zinc-800 bg-[#111111] p-6">
+
+                        <div
+                            class="flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-500/10">
+
+                            <i
+                                data-lucide="shield-check"
+                                class="w-7 h-7 text-emerald-500">
+                            </i>
+
+                        </div>
+
+                        <h3
+                            class="mt-6 text-xl font-bold text-zinc-100">
+
+                            Trusted Security
+
+                        </h3>
+
+                        <p
+                            class="mt-3 text-zinc-500 leading-7">
+
+                            CCTV and smart security systems installed
+                            to professional standards.
+
+                        </p>
+
+                    </div>
+
+                    <!-- Feature -->
+
+                    <div
+                        class="rounded-2xl border border-zinc-800 bg-[#111111] p-6">
+
+                        <div
+                            class="flex h-14 w-14 items-center justify-center rounded-2xl bg-amber-500/10">
+
+                            <i
+                                data-lucide="sun-medium"
+                                class="w-7 h-7 text-amber-500">
+                            </i>
+
+                        </div>
+
+                        <h3
+                            class="mt-6 text-xl font-bold text-zinc-100">
+
+                            Sustainable Energy
+
+                        </h3>
+
+                        <p
+                            class="mt-3 text-zinc-500 leading-7">
+
+                            Reliable solar solutions that reduce energy
+                            costs and improve efficiency.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- CTA -->
+
+                <div class="mt-12">
+
+                    <a
+                        href="#contact"
+                        class="inline-flex items-center gap-3 rounded-xl bg-emerald-500 px-8 py-4 font-bold text-black transition duration-300 hover:bg-emerald-400">
+
+                        Work With Us
+
+                        <i
+                            data-lucide="arrow-right"
+                            class="w-5 h-5">
+                        </i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
-<!-- Portfolio -->
-<section id="portfolio" class="bg-[#0F172A] py-12">
-  <h2 class="text-center text-[40px] font-bold text-cyan-400 mb-8">Our Portfolio</h2>
-  <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-4">
-    
-    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-      <img class="w-full h-[200px] object-cover" src="img/2.jpg" alt="Solar Panel Installation">
-      <div class="p-6">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2">Solar Panel Installation</h3>
-        <p class="text-gray-300">
-          🌞 A fully operational solar panel system installed for a residential property.
-        </p>
-      </div>
+
+<!-- SERVICES -->
+<section
+    id="services"
+    class="relative py-28 bg-[#090909] overflow-hidden">
+
+    <!-- Background Glow -->
+
+    <div
+        class="absolute right-0 top-0 h-[500px] w-[500px] rounded-full bg-emerald-500/10 blur-[180px]">
     </div>
 
-    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-      <img class="w-full h-[200px] object-cover" src="img/3.jpg" alt="DSTV Dish Installation">
-      <div class="p-6">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2">DSTV Dish Installation</h3>
-        <p class="text-gray-300">
-          📡 Successfully installed and configured DSTV dish for seamless entertainment.
-        </p>
-      </div>
-    </div>
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-8">
 
-    <div class="bg-[#1E293B] shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-      <img class="w-full h-[200px] object-cover" src="img/1.jpg" alt="CCTV Setup">
-      <div class="p-6">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2">CCTV Setup</h3>
-        <p>
-          📷  CCTV up and monitorining your environment 
-        </p>
-      </div>
-  </div>
-</div>
-</section>
+        <!-- Heading -->
 
-<!-- FAQ Section -->
-<section id="faq" class="py-12 bg-[#0F172A]">
-  <div class="container mx-auto px-4">
-    <h2 class="text-center text-[40px] font-bold text-cyan-400 mb-8">Frequently Asked Questions</h2>
-    <div class="space-y-6">
-      <!-- Question 1 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(1)">
-          What services does Sovchi Technology provide? 
-          <span id="faq-icon-1" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-1" class="text-gray-300 hidden">
-          <strong>Sovchi Technology provides hardware installation services such as CCTV installation, solar panel setup, network installation, and more.</strong>
-        </p>
-      </div>
+        <div
+            class="max-w-3xl mx-auto text-center"
+            data-aos="fade-up">
 
-      <!-- Question 2 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(2)">
-          How can I contact Sovchi Technology? 
-          <span id="faq-icon-2" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-2" class="text-gray-300 hidden">
-          <strong>You can contact us via phone at +234 805 902 3784 or email us at starapeman4life@gmail.com. Our working hours are Monday to Friday, 8:00 AM to 6:00 PM.</strong>
-        </p>
-      </div>
+            <span
+                class="inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-5 py-2 text-sm font-medium text-emerald-400">
 
-      <!-- Question 3 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(3)">
-          Do you offer customized solutions? 
-          <span id="faq-icon-3" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-3" class="text-gray-300 hidden">
-          <strong>Yes, we provide tailored solutions to meet the unique needs of each client, whether for homes or businesses.</strong>
-        </p>
-      </div>
+                <i data-lucide="briefcase-business" class="w-4 h-4"></i>
 
-      <!-- Question 4 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(4)">
-          What is your experience in the industry? 
-          <span id="faq-icon-4" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-4" class="text-gray-300 hidden">
-          <strong>Sovchi Technology has over 10 years of experience in hardware installation, ensuring top-notch service delivery.</strong>
-        </p>
-      </div>
+                OUR SERVICES
 
-      <!-- Question 5 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(5)">
-          Do you provide after-sales support? 
-          <span id="faq-icon-5" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-5" class="text-gray-300 hidden">
-          <strong>Yes, we offer after-sales support to ensure customer satisfaction and address any issues that may arise.</strong>
-        </p>
-      </div>
+            </span>
 
-      <!-- Question 6 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(6)">
-          What areas do you serve? 
-          <span id="faq-icon-6" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-6" class="text-gray-300 hidden">
-          <strong>We serve clients across Nigeria, providing reliable hardware installation services for homes and businesses.</strong>
-        </p>
-      </div>
+            <h2
+                class="mt-8 text-4xl md:text-5xl xl:text-6xl font-extrabold text-zinc-100">
 
-      <!-- Question 7 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(7)">
-          How long does an installation take? 
-          <span id="faq-icon-7" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-7" class="text-gray-300 hidden">
-          <strong>The duration of an installation depends on the complexity of the project. Most installations are completed within 1-3 days.</strong>
-        </p>
-      </div>
+                Technology Solutions Built Around Your Needs
 
-      <!-- Question 8 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(8)">
-          Do you offer warranties on your services? 
-          <span id="faq-icon-8" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-8" class="text-gray-300 hidden">
-          <strong>Yes, we provide warranties on our installations to ensure peace of mind for our clients.</strong>
-        </p>
-      </div>
+            </h2>
 
-      <!-- Question 9 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(9)">
-          Can I request a quote online? 
-          <span id="faq-icon-9" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-9" class="text-gray-300 hidden">
-          <strong>Yes, you can request a quote through our website by filling out the "Request a Quote" form.</strong>
-        </p>
-      </div>
+            <p
+                class="mt-6 text-lg leading-8 text-zinc-400">
 
-      <!-- Question 10 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(10)">
-          What payment methods do you accept? 
-          <span id="faq-icon-10" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-10" class="text-gray-300 hidden">
-          <strong>We accept bank transfers, credit/debit cards, and cash payments.</strong>
-        </p>
-      </div>
+                We provide professional installation, maintenance and
+                technical support for residential, commercial and industrial
+                clients throughout Nigeria.
 
-      <!-- Question 11 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(11)">
-          Can I reschedule my installation appointment? 
-          <span id="faq-icon-11" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-11" class="text-gray-300 hidden">
-          <strong>Yes, you can reschedule your appointment by contacting our support team at least 24 hours in advance.</strong>
-        </p>
-      </div>
+            </p>
 
-      <!-- Question 12 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(12)">
-          Do you provide training on installed systems? 
-          <span id="faq-icon-12" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-12" class="text-gray-300 hidden">
-          <strong>Yes, we provide training to help you understand and operate the installed systems effectively.</strong>
-        </p>
-      </div>
-
-      <!-- Question 13 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(13)">
-          Are your technicians certified? 
-          <span id="faq-icon-13" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-13" class="text-gray-300 hidden">
-          <strong>Yes, our technicians are certified professionals with extensive experience in hardware installation.</strong>
-        </p>
-      </div>
-
-      <!-- Question 14 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(14)">
-          Can I customize my installation package? 
-          <span id="faq-icon-14" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-14" class="text-gray-300 hidden">
-          <strong>Yes, we offer customizable installation packages to suit your specific needs and budget.</strong>
-        </p>
-      </div>
-
-      <!-- Question 15 -->
-      <div class="bg-[#1E293B] p-6 rounded-lg shadow-lg">
-        <h3 class="text-lg font-bold text-cyan-400 mb-2 cursor-pointer flex justify-between items-center" onclick="toggleFaq(15)">
-          How do I provide feedback on your services? 
-          <span id="faq-icon-15" class="text-cyan-400">▼</span>
-        </h3>
-        <p id="faq-answer-15" class="text-gray-300 hidden">
-          <strong>You can provide feedback through our website's feedback form or by contacting our support team directly.</strong>
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Request a Quote Section -->
-<section id="request-quote" class="py-12 bg-[#1E293B]">
-  <div class="container mx-auto px-4">
-    <h2 class="text-center text-[40px] font-bold text-cyan-400 mb-8">Request a Quote</h2>
-    <p class="text-center text-gray-300 mb-8">
-      Fill out the form below to request a quote for our hardware installation services. We'll get back to you promptly.
-    </p>
-    <form id="quoteForm" class="bg-[#0F172A] shadow-lg rounded-lg p-6 max-w-2xl mx-auto">
-      <div class="mb-4">
-        <label for="name" class="block text-gray-300 font-semibold mb-2">Your Name</label>
-        <input type="text" id="name" name="name" placeholder="Enter your name"
-          class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
-      </div>
-      <div class="mb-4">
-        <label for="email" class="block text-gray-300 font-semibold mb-2">Your Email</label>
-        <input type="email" id="email" name="email" placeholder="Enter your email"
-          class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
-      </div>
-      <div class="mb-4">
-        <label for="phone" class="block text-gray-300 font-semibold mb-2">Your Phone</label>
-        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number"
-          class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
-      </div>
-      <div class="mb-4">
-        <label for="service" class="block text-gray-300 font-semibold mb-2">Service Required</label>
-        <select id="service" name="service"
-          class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500">
-          <option value="" disabled selected>Select a Service</option>
-          <option value="cctv">CCTV Installation</option>
-          <option value="solar">Solar Panel Installation</option>
-          <option value="network">Network Installation</option>
-          <option value="satellite">Satellite Installation</option>
-          <option value="electrical">Electrical Installation</option>
-          <option value="key">Key Programming</option>
-        </select>
-      </div>
-      <div class="mb-4">
-        <label for="message" class="block text-gray-300 font-semibold mb-2">Additional Details</label>
-        <textarea id="message" name="message" rows="4" placeholder="Provide any additional details"
-          class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500"></textarea>
-      </div>
-      <button type="submit"
-        class="bg-cyan-500 text-white px-6 py-2 rounded-lg hover:bg-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-400 w-full">
-        Submit Request
-      </button>
-    </form>
-  </div>
-</section>
-
-<!-- Contact Us -->
-<section id="contact-form" class="py-12 bg-[#1E293B]">
-  <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-    <!-- Contact Form -->
-    <div class="bg-[#0F172A] shadow-lg rounded-lg p-6">
-      <h2 class="text-center text-[30px] font-bold text-cyan-400 mb-6">Get in Touch</h2>
-      <form id="contactForm">
-        <div class="mb-4">
-          <label for="name" class="block text-gray-300 font-semibold mb-2">Name</label>
-          <input type="text" id="name" name="name" placeholder="Your Name"
-            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
-          <p id="name-error" class="text-red-500 text-sm hidden">Name is required.</p>
         </div>
 
-        <div class="mb-4">
-          <label for="email" class="block text-gray-300 font-semibold mb-2">Email</label>
-          <input type="email" id="email" name="email" placeholder="Your Email"
-            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
-          <p id="email-error" class="text-red-500 text-sm hidden">Valid email is required.</p>
+        <!-- Services Grid -->
+
+        <div
+            class="mt-20 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+
+            <!-- CCTV -->
+
+            <div
+                class="group flex h-full flex-col rounded-[32px] border border-zinc-800 bg-[#111111]/80 p-8 backdrop-blur-xl transition duration-500 hover:-translate-y-2 hover:border-emerald-500 hover:shadow-[0_0_40px_rgba(16,185,129,.12)]"
+                data-aos="fade-up">
+
+                <div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-500/10">
+
+                    <i data-lucide="camera" class="w-8 h-8 text-emerald-500"></i>
+
+                </div>
+
+                <h3 class="mt-8 text-2xl font-bold text-zinc-100">
+                    CCTV Installation
+                </h3>
+
+                <p class="mt-5 flex-1 leading-8 text-zinc-500">
+                    HD surveillance systems for homes, offices, schools,
+                    hotels and commercial buildings with remote monitoring.
+                </p>
+
+                <a
+                    href="#contact"
+                    class="mt-8 inline-flex items-center gap-2 font-semibold text-emerald-400 transition hover:gap-4">
+
+                    Learn More
+
+                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
+
+                </a>
+
+            </div>
+
+            <!-- Solar -->
+
+            <div
+                class="group flex h-full flex-col rounded-[32px] border border-zinc-800 bg-[#111111]/80 p-8 backdrop-blur-xl transition duration-500 hover:-translate-y-2 hover:border-amber-500 hover:shadow-[0_0_40px_rgba(245,158,11,.12)]"
+                data-aos="fade-up"
+                data-aos-delay="100">
+
+                <div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-500/10">
+
+                    <i data-lucide="sun" class="w-8 h-8 text-amber-500"></i>
+
+                </div>
+
+                <h3 class="mt-8 text-2xl font-bold text-zinc-100">
+                    Solar Installation
+                </h3>
+
+                <p class="mt-5 flex-1 leading-8 text-zinc-500">
+                    Reliable solar power systems with inverters,
+                    batteries and panels for uninterrupted electricity.
+                </p>
+
+                <a
+                    href="#contact"
+                    class="mt-8 inline-flex items-center gap-2 font-semibold text-emerald-400 transition hover:gap-4">
+
+                    Learn More
+
+                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
+
+                </a>
+
+            </div>
+
+            <!-- Networking -->
+
+            <div
+                class="group flex h-full flex-col rounded-[32px] border border-zinc-800 bg-[#111111]/80 p-8 backdrop-blur-xl transition duration-500 hover:-translate-y-2 hover:border-emerald-500"
+                data-aos="fade-up"
+                data-aos-delay="200">
+
+                <div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-500/10">
+
+                    <i data-lucide="network" class="w-8 h-8 text-emerald-500"></i>
+
+                </div>
+
+                <h3 class="mt-8 text-2xl font-bold text-zinc-100">
+                    Network Installation
+                </h3>
+
+                <p class="mt-5 flex-1 leading-8 text-zinc-500">
+                    Structured cabling, Wi-Fi deployment, LAN setup,
+                    server racks and enterprise networking solutions.
+                </p>
+
+                <a href="#contact"
+                    class="mt-8 inline-flex items-center gap-2 font-semibold text-emerald-400 transition hover:gap-4">
+
+                    Learn More
+
+                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
+
+                </a>
+
+            </div>
+
+            <!-- Electrical -->
+
+            <div
+                class="group flex h-full flex-col rounded-[32px] border border-zinc-800 bg-[#111111]/80 p-8 backdrop-blur-xl transition duration-500 hover:-translate-y-2 hover:border-amber-500"
+                data-aos="fade-up">
+
+                <div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-500/10">
+
+                    <i data-lucide="bolt" class="w-8 h-8 text-amber-500"></i>
+
+                </div>
+
+                <h3 class="mt-8 text-2xl font-bold text-zinc-100">
+                    Electrical Installation
+                </h3>
+
+                <p class="mt-5 flex-1 leading-8 text-zinc-500">
+                    Safe electrical wiring, lighting systems,
+                    distribution boards and complete installations.
+                </p>
+
+                <a href="#contact"
+                    class="mt-8 inline-flex items-center gap-2 font-semibold text-emerald-400 transition hover:gap-4">
+
+                    Learn More
+
+                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
+
+                </a>
+
+            </div>
+
+            <!-- Smart Locks -->
+
+            <div
+                class="group flex h-full flex-col rounded-[32px] border border-zinc-800 bg-[#111111]/80 p-8 backdrop-blur-xl transition duration-500 hover:-translate-y-2 hover:border-emerald-500"
+                data-aos="fade-up"
+                data-aos-delay="100">
+
+                <div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-500/10">
+
+                    <i data-lucide="lock-keyhole" class="w-8 h-8 text-emerald-500"></i>
+
+                </div>
+
+                <h3 class="mt-8 text-2xl font-bold text-zinc-100">
+                    Smart Lock Systems
+                </h3>
+
+                <p class="mt-5 flex-1 leading-8 text-zinc-500">
+                    Biometric, fingerprint and digital access control
+                    systems for homes and businesses.
+                </p>
+
+                <a href="#contact"
+                    class="mt-8 inline-flex items-center gap-2 font-semibold text-emerald-400 transition hover:gap-4">
+
+                    Learn More
+
+                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
+
+                </a>
+
+            </div>
+
+            <!-- DSTV -->
+
+            <div
+                class="group flex h-full flex-col rounded-[32px] border border-zinc-800 bg-[#111111]/80 p-8 backdrop-blur-xl transition duration-500 hover:-translate-y-2 hover:border-amber-500"
+                data-aos="fade-up"
+                data-aos-delay="200">
+
+                <div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-500/10">
+
+                    <i data-lucide="satellite-dish" class="w-8 h-8 text-amber-500"></i>
+
+                </div>
+
+                <h3 class="mt-8 text-2xl font-bold text-zinc-100">
+                    DSTV & CBT Setup
+                </h3>
+
+                <p class="mt-5 flex-1 leading-8 text-zinc-500">
+                    Professional DSTV installation and complete CBT
+                    centre setup with networking and equipment.
+                </p>
+
+                <a href="#contact"
+                    class="mt-8 inline-flex items-center gap-2 font-semibold text-emerald-400 transition hover:gap-4">
+
+                    Learn More
+
+                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
+
+                </a>
+
+            </div>
+
         </div>
 
-        <div class="mb-4">
-          <label for="phone" class="block text-gray-300 font-semibold mb-2">Phone</label>
-          <input type="tel" id="phone" name="phone" placeholder="Your Phone Number"
-            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" />
-          <p id="phone-error" class="text-red-500 text-sm hidden">Phone number is required.</p>
-        </div>
-
-        <div class="mb-4">
-          <label for="message" class="block text-gray-300 font-semibold mb-2">Message</label>
-          <textarea id="message" name="message" rows="4" placeholder="Your Message"
-            class="w-full border border-gray-600 rounded-lg px-4 py-2 bg-[#1E293B] text-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500"></textarea>
-          <p id="message-error" class="text-red-500 text-sm hidden">Message is required.</p>
-        </div>
-
-        <button type="submit"
-          class="bg-cyan-500 text-white px-6 py-2 rounded-lg hover:bg-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-400 w-full">
-          Send Message
-        </button>
-      </form>
     </div>
 
-    <!-- Contact Details -->
-    <div class="text-gray-300">
-      <h3 class="text-[30px] font-bold mb-4 text-cyan-400">Contact Information</h3>
-      <p class="mb-4">
-        Reach out to us via phone or email. We're here to assist you!
-      </p>
-      <div class="mb-4">
-        <p class="font-semibold">Phone:</p>
-        <a href="tel:+2348059023784" class="text-cyan-400 hover:underline block">
-          +234 805 902 3784
-        </a>
-        <a href="tel:+2347035509304" class="text-cyan-400 hover:underline block">
-          +234 703 550 9304
-        </a>
-      </div>
-      <div class="mb-4">
-        <p class="font-semibold">Email:</p>
-        <a href="mailto:starapeman4life@gmail.com" class="text-cyan-400 hover:underline">
-          starapeman4life@gmail.com
-        </a>
-      </div>
-      <div class="mb-4">
-        <p class="font-semibold">Working Hours:</p>
-        <p class="text-gray-400">Monday - Friday: 8:00 AM - 6:00 PM</p>
-        <p class="text-gray-400">Saturday: 9:00 AM - 4:00 PM</p>
-        <p class="text-gray-400">Sunday: Closed</p>
-      </div>
-    </div>
-  </div>
 </section>
 
-<!-- Footer -->
-<footer class="bg-[#0F172A] text-gray-300 py-8">
-  <div class="container mx-auto px-4">
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-      <!-- About Section -->
-      <div>
-        <h3 class="text-lg font-bold text-cyan-400 mb-4">About Sovchi Technology</h3>
-        <p class="text-gray-400">
-          Sovchi Technology provides reliable hardware installation services for homes and businesses. Your satisfaction is our priority.
-        </p>
-      </div>
+<!-- WHY CHOOSE US -->
+<section
+    id="why-us"
+    class="relative py-28 bg-[#050505] overflow-hidden">
 
-      <!-- Quick Links -->
-      <div>
-        <h3 class="text-lg font-bold text-cyan-400 mb-4">Quick Links</h3>
-        <ul class="space-y-2">
-          <li><a href="#hero" class="hover:text-cyan-400">Home</a></li>
-          <li><a href="#about" class="hover:text-cyan-400">About Us</a></li>
-          <li><a href="#services" class="hover:text-cyan-400">Our Services</a></li>
-          <li><a href="#testimonials" class="hover:text-cyan-400">Testimonials</a></li>
-          <li><a href="#faq" class="hover:text-cyan-400">FAQ</a></li>
-          <li><a href="#request-quote" class="hover:text-cyan-400">Request a Quote</a></li>
-          <li><a href="#contact-form" class="hover:text-cyan-400">Contact Us</a></li>
-        </ul>
-      </div>
-
-      <!-- Contact Info -->
-      <div>
-        <h3 class="text-lg font-bold text-cyan-400 mb-4">Contact Us</h3>
-        <p class="text-gray-400">Phone: <a href="tel:+2348059023784" class="hover:text-cyan-400">+234 805 902 3784</a></p>
-        <p class="text-gray-400">Phone: <a href="tel:+2347035509304" class="hover:text-cyan-400">+234 703 550 9304</a></p>
-        <p class="text-gray-400">Email: <a href="mailto:starapeman4life@gmail.com" class="hover:text-cyan-400">starapeman4life@gmail.com</a></p>
-      </div>
+    <!-- Background Glow -->
+    <div
+        class="absolute -right-32 top-0 w-[550px] h-[550px] rounded-full bg-emerald-500/10 blur-[180px]">
     </div>
 
-    <!-- Footer Bottom -->
-    <div class="mt-8 text-center text-gray-500 border-t border-gray-700 pt-4">
-      <p>&copy; 2025 Sovchi Technology. All rights reserved.</p>
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+        <div class="grid lg:grid-cols-2 gap-20 items-center">
+
+            <!-- LEFT CONTENT -->
+
+            <div data-aos="fade-right">
+
+                <span
+                    class="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 text-emerald-400 font-medium">
+
+                    <i data-lucide="shield-check" class="w-4 h-4"></i>
+
+                    WHY CHOOSE SOVCHI
+
+                </span>
+
+                <h2
+                    class="mt-8 text-4xl md:text-6xl font-extrabold text-zinc-100 leading-tight">
+
+                    We Deliver More Than
+                    <span class="text-emerald-500">
+                        Installation
+                    </span>
+
+                </h2>
+
+                <p
+                    class="mt-8 text-lg leading-9 text-zinc-400">
+
+                    At Sovchi Technology, every installation is designed
+                    for long-term reliability. We combine premium equipment,
+                    skilled technicians, and excellent customer service to
+                    provide solutions that protect, power, and connect your
+                    home or business.
+
+                </p>
+
+                <!-- FEATURES -->
+
+                <div class="mt-14 space-y-8">
+
+                    <!-- Feature -->
+
+                    <div class="flex gap-5">
+
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center shrink-0">
+
+                            <i
+                                data-lucide="badge-check"
+                                class="w-7 h-7 text-emerald-500">
+                            </i>
+
+                        </div>
+
+                        <div>
+
+                            <h4
+                                class="text-xl font-bold text-zinc-100">
+
+                                Certified Professionals
+
+                            </h4>
+
+                            <p
+                                class="mt-2 text-zinc-500 leading-7">
+
+                                Every installation follows industry best
+                                practices to ensure safety, durability,
+                                and top performance.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Feature -->
+
+                    <div class="flex gap-5">
+
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center shrink-0">
+
+                            <i
+                                data-lucide="clock-3"
+                                class="w-7 h-7 text-amber-500">
+                            </i>
+
+                        </div>
+
+                        <div>
+
+                            <h4
+                                class="text-xl font-bold text-zinc-100">
+
+                                Fast Project Delivery
+
+                            </h4>
+
+                            <p
+                                class="mt-2 text-zinc-500 leading-7">
+
+                                We complete projects efficiently while
+                                maintaining high installation quality.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Feature -->
+
+                    <div class="flex gap-5">
+
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center shrink-0">
+
+                            <i
+                                data-lucide="headset"
+                                class="w-7 h-7 text-emerald-500">
+                            </i>
+
+                        </div>
+
+                        <div>
+
+                            <h4
+                                class="text-xl font-bold text-zinc-100">
+
+                                Reliable Support
+
+                            </h4>
+
+                            <p
+                                class="mt-2 text-zinc-500 leading-7">
+
+                                Our relationship doesn't end after
+                                installation. We provide maintenance,
+                                upgrades, and technical support whenever
+                                you need assistance.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE -->
+
+            <div
+                class="grid sm:grid-cols-2 gap-6"
+                data-aos="fade-left">
+
+                <!-- Card -->
+
+                <div
+                    class="rounded-[30px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-8 hover:border-emerald-500 transition duration-500 hover:-translate-y-2">
+
+                    <div
+                        class="w-16 h-16 rounded-2xl bg-emerald-500/10 flex items-center justify-center">
+
+                        <i
+                            data-lucide="briefcase-business"
+                            class="w-8 h-8 text-emerald-500">
+                        </i>
+
+                    </div>
+
+                    <h3
+                        class="mt-8 text-5xl font-black text-emerald-500 counter"
+                        data-target="500">
+
+                        0+
+
+                    </h3>
+
+                    <p
+                        class="mt-3 text-zinc-500">
+
+                        Projects Completed
+
+                    </p>
+
+                </div>
+
+                <!-- Card -->
+
+                <div
+                    class="rounded-[30px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-8 hover:border-amber-500 transition duration-500 hover:-translate-y-2">
+
+                    <div
+                        class="w-16 h-16 rounded-2xl bg-amber-500/10 flex items-center justify-center">
+
+                        <i
+                            data-lucide="users"
+                            class="w-8 h-8 text-amber-500">
+                        </i>
+
+                    </div>
+
+                    <h3
+                        class="mt-8 text-5xl font-black text-amber-500 counter"
+                        data-target="300">
+
+                        0+
+
+                    </h3>
+
+                    <p
+                        class="mt-3 text-zinc-500">
+
+                        Happy Clients
+
+                    </p>
+
+                </div>
+
+                <!-- Card -->
+
+                <div
+                    class="rounded-[30px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-8 hover:border-emerald-500 transition duration-500 hover:-translate-y-2">
+
+                    <div
+                        class="w-16 h-16 rounded-2xl bg-emerald-500/10 flex items-center justify-center">
+
+                        <i
+                            data-lucide="award"
+                            class="w-8 h-8 text-emerald-500">
+                        </i>
+
+                    </div>
+
+                    <h3
+                        class="mt-8 text-5xl font-black text-emerald-500">
+
+                        10+
+
+                    </h3>
+
+                    <p
+                        class="mt-3 text-zinc-500">
+
+                        Years Experience
+
+                    </p>
+
+                </div>
+
+                <!-- Card -->
+
+                <div
+                    class="rounded-[30px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-8 hover:border-amber-500 transition duration-500 hover:-translate-y-2">
+
+                    <div
+                        class="w-16 h-16 rounded-2xl bg-amber-500/10 flex items-center justify-center">
+
+                        <i
+                            data-lucide="headphones"
+                            class="w-8 h-8 text-amber-500">
+                        </i>
+
+                    </div>
+
+                    <h3
+                        class="mt-8 text-5xl font-black text-amber-500">
+
+                        24/7
+
+                    </h3>
+
+                    <p
+                        class="mt-3 text-zinc-500">
+
+                        Technical Support
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
     </div>
-  </div>
+
+</section>
+
+<!-- PORTFOLIO -->
+<section
+    id="portfolio"
+    class="relative py-28 bg-[#090909] overflow-hidden">
+
+    <!-- Background Glow -->
+    <div
+        class="absolute left-0 bottom-0 w-[600px] h-[600px] rounded-full bg-emerald-500/10 blur-[200px]">
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+        <!-- Section Header -->
+
+        <div
+            class="max-w-3xl mx-auto text-center"
+            data-aos="fade-up">
+
+            <span
+                class="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 text-emerald-400">
+
+                <i data-lucide="briefcase-business"
+                    class="w-4 h-4"></i>
+
+                FEATURED PROJECTS
+
+            </span>
+
+            <h2
+                class="mt-8 text-4xl md:text-6xl font-extrabold text-zinc-100 leading-tight">
+
+                Real Projects.
+
+                <span class="text-emerald-500">
+
+                    Real Results.
+
+                </span>
+
+            </h2>
+
+            <p
+                class="mt-8 text-lg leading-8 text-zinc-400">
+
+                Explore some of our completed projects in CCTV,
+                Solar Energy, Networking, Electrical Installation,
+                Smart Security and Digital Infrastructure.
+
+            </p>
+
+        </div>
+
+        <!-- Filter Buttons -->
+
+        <div
+            class="flex flex-wrap justify-center gap-4 mt-16"
+            data-aos="fade-up">
+
+            <button
+                class="px-6 py-3 rounded-full bg-emerald-500 text-black font-semibold">
+
+                All
+
+            </button>
+
+            <button
+                class="px-6 py-3 rounded-full border border-zinc-700 text-zinc-400 hover:border-emerald-500 hover:text-emerald-400 transition">
+
+                CCTV
+
+            </button>
+
+            <button
+                class="px-6 py-3 rounded-full border border-zinc-700 text-zinc-400 hover:border-emerald-500 hover:text-emerald-400 transition">
+
+                Solar
+
+            </button>
+
+            <button
+                class="px-6 py-3 rounded-full border border-zinc-700 text-zinc-400 hover:border-emerald-500 hover:text-emerald-400 transition">
+
+                Networking
+
+            </button>
+
+            <button
+                class="px-6 py-3 rounded-full border border-zinc-700 text-zinc-400 hover:border-emerald-500 hover:text-emerald-400 transition">
+
+                Electrical
+
+            </button>
+
+            <button
+                class="px-6 py-3 rounded-full border border-zinc-700 text-zinc-400 hover:border-emerald-500 hover:text-emerald-400 transition">
+
+                Smart Security
+
+            </button>
+
+        </div>
+
+        <!-- Portfolio Grid -->
+
+        <div
+            class="grid md:grid-cols-2 xl:grid-cols-3 gap-8 mt-20">
+
+                     
+            <!-- PROJECT 1 -->
+             <article
+                class="group overflow-hidden rounded-[32px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl hover:border-emerald-500 transition duration-500"
+                data-aos="zoom-in">
+
+                <div class="relative overflow-hidden">
+
+                    <img
+                        src="img/cctv.jpg"
+                        alt="Commercial CCTV Installation"
+                        loading="lazy"
+                        class="w-full h-80 object-cover transition duration-700 group-hover:scale-110">
+
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+
+                    <span
+                        class="absolute top-5 left-5 px-4 py-2 rounded-full bg-black/70 border border-zinc-700 text-sm text-emerald-400 backdrop-blur-xl">
+
+                        CCTV Installation
+
+                    </span>
+
+                </div>
+
+                <div class="p-8">
+
+                    <h3 class="text-2xl font-bold text-zinc-100">
+
+                        Commercial CCTV System
+
+                    </h3>
+
+                    <p class="mt-5 text-zinc-500 leading-8">
+
+                        Installation of HD surveillance cameras with
+                        remote monitoring, secure recording,
+                        and mobile access.
+
+                    </p>
+
+                    <a
+                        href="#contact"
+                        class="inline-flex items-center gap-2 mt-8 font-semibold text-emerald-400 hover:gap-4 transition-all">
+
+                        View Project
+
+                        <i
+                            data-lucide="arrow-right"
+                            class="w-5 h-5">
+                        </i>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+           
+            <!-- PROJECT 2 -->
+             <article
+                class="group overflow-hidden rounded-[32px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl hover:border-amber-500 transition duration-500"
+                data-aos="zoom-in"
+                data-aos-delay="100">
+
+                <div class="relative overflow-hidden">
+
+                    <img
+                        src="img/solar.jpg"
+                        alt="Solar Installation"
+                        loading="lazy"
+                        class="w-full h-80 object-cover transition duration-700 group-hover:scale-110">
+
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+
+                    <span
+                        class="absolute top-5 left-5 px-4 py-2 rounded-full bg-black/70 border border-zinc-700 text-sm text-amber-400 backdrop-blur-xl">
+
+                        Solar Energy
+
+                    </span>
+
+                </div>
+
+                <div class="p-8">
+
+                    <h3 class="text-2xl font-bold text-zinc-100">
+
+                        Residential Solar Project
+
+                    </h3>
+
+                    <p class="mt-5 text-zinc-500 leading-8">
+
+                        Complete solar inverter and battery
+                        installation for uninterrupted
+                        home power supply.
+
+                    </p>
+
+                    <a
+                        href="#contact"
+                        class="inline-flex items-center gap-2 mt-8 font-semibold text-emerald-400 hover:gap-4 transition-all">
+
+                        View Project
+
+                        <i
+                            data-lucide="arrow-right"
+                            class="w-5 h-5">
+                        </i>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+          
+            <!-- PROJECT 3 -->
+            <article
+                class="group overflow-hidden rounded-[32px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl hover:border-emerald-500 transition duration-500"
+                data-aos="zoom-in"
+                data-aos-delay="200">
+
+                <div class="relative overflow-hidden">
+
+                    <img
+                        src="img/internal.jpg"
+                        alt="Network Installation"
+                        loading="lazy"
+                        class="w-full h-80 object-cover transition duration-700 group-hover:scale-110">
+
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+
+                    <span
+                        class="absolute top-5 left-5 px-4 py-2 rounded-full bg-black/70 border border-zinc-700 text-sm text-emerald-400 backdrop-blur-xl">
+
+                        Networking
+
+                    </span>
+
+                </div>
+
+                <div class="p-8">
+
+                    <h3 class="text-2xl font-bold text-zinc-100">
+
+                        Office Network Setup
+
+                    </h3>
+
+                    <p class="mt-5 text-zinc-500 leading-8">
+
+                        Structured LAN cabling, Wi-Fi deployment,
+                        rack installation and network configuration
+                        for modern offices.
+
+                    </p>
+
+                    <a
+                        href="#contact"
+                        class="inline-flex items-center gap-2 mt-8 font-semibold text-emerald-400 hover:gap-4 transition-all">
+
+                        View Project
+
+                        <i
+                            data-lucide="arrow-right"
+                            class="w-5 h-5">
+                        </i>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+               
+            <!-- PROJECT 4 -->
+            <article
+                class="group overflow-hidden rounded-[32px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl hover:border-amber-500 transition duration-500"
+                data-aos="zoom-in">
+
+                <div class="relative overflow-hidden">
+
+                    <img
+                        src="img/electr.jpg"
+                        alt="Electrical Installation"
+                        loading="lazy"
+                        class="w-full h-80 object-cover transition duration-700 group-hover:scale-110">
+
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+
+                    <span
+                        class="absolute top-5 left-5 px-4 py-2 rounded-full bg-black/70 border border-zinc-700 text-sm text-amber-400 backdrop-blur-xl">
+
+                        Electrical
+
+                    </span>
+
+                </div>
+
+                <div class="p-8">
+
+                    <h3 class="text-2xl font-bold text-zinc-100">
+
+                        Commercial Electrical Installation
+
+                    </h3>
+
+                    <p class="mt-5 text-zinc-500 leading-8">
+
+                        Complete electrical wiring, distribution,
+                        lighting installation and power systems
+                        for offices and commercial buildings.
+
+                    </p>
+
+                    <a
+                        href="#contact"
+                        class="inline-flex items-center gap-2 mt-8 font-semibold text-emerald-400 hover:gap-4 transition-all">
+
+                        View Project
+
+                        <i data-lucide="arrow-right"
+                            class="w-5 h-5"></i>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- PROJECT 5 -->
+            <article
+                class="group overflow-hidden rounded-[32px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl hover:border-emerald-500 transition duration-500"
+                data-aos="zoom-in"
+                data-aos-delay="100">
+
+                <div class="relative overflow-hidden">
+
+                    <img
+                        src="img/key.jpg"
+                        alt="Smart Lock Installation"
+                        loading="lazy"
+                        class="w-full h-80 object-cover transition duration-700 group-hover:scale-110">
+
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+
+                    <span
+                        class="absolute top-5 left-5 px-4 py-2 rounded-full bg-black/70 border border-zinc-700 text-sm text-emerald-400 backdrop-blur-xl">
+
+                        Smart Security
+
+                    </span>
+
+                </div>
+
+                <div class="p-8">
+
+                    <h3 class="text-2xl font-bold text-zinc-100">
+
+                        Smart Lock & Access Control
+
+                    </h3>
+
+                    <p class="mt-5 text-zinc-500 leading-8">
+
+                        Installation of fingerprint locks,
+                        digital access systems and smart
+                        security solutions.
+
+                    </p>
+
+                    <a
+                        href="#contact"
+                        class="inline-flex items-center gap-2 mt-8 font-semibold text-emerald-400 hover:gap-4 transition-all">
+
+                        View Project
+
+                        <i data-lucide="arrow-right"
+                            class="w-5 h-5"></i>
+
+                    </a>
+
+                </div>
+
+            </article>
+ 
+            <!-- PROJECT 6 -->
+            <article
+                class="group overflow-hidden rounded-[32px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl hover:border-amber-500 transition duration-500"
+                data-aos="zoom-in"
+                data-aos-delay="200">
+
+                <div class="relative overflow-hidden">
+
+                    <img
+                        src="img/dstv.jpg"
+                        alt="DSTV and CBT Setup"
+                        loading="lazy"
+                        class="w-full h-80 object-cover transition duration-700 group-hover:scale-110">
+
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+
+                    <span
+                        class="absolute top-5 left-5 px-4 py-2 rounded-full bg-black/70 border border-zinc-700 text-sm text-amber-400 backdrop-blur-xl">
+
+                        DSTV • CBT
+
+                    </span>
+
+                </div>
+
+                <div class="p-8">
+
+                    <h3 class="text-2xl font-bold text-zinc-100">
+
+                        DSTV & CBT Centre Setup
+
+                    </h3>
+
+                    <p class="mt-5 text-zinc-500 leading-8">
+
+                        Professional satellite installation,
+                        decoder configuration and complete
+                        CBT centre deployment.
+
+                    </p>
+
+                    <a
+                        href="#contact"
+                        class="inline-flex items-center gap-2 mt-8 font-semibold text-emerald-400 hover:gap-4 transition-all">
+
+                        View Project
+
+                        <i data-lucide="arrow-right"
+                            class="w-5 h-5"></i>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <!-- CTA -->
+
+        <div
+            class="mt-20 text-center"
+            data-aos="fade-up">
+
+            <a
+                href="#contact"
+                class="inline-flex items-center gap-3 px-8 py-4 rounded-2xl bg-emerald-500 text-black font-bold hover:bg-emerald-400 transition duration-300">
+
+                Start Your Project
+
+                <i
+                    data-lucide="arrow-right"
+                    class="w-5 h-5"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- OUR PTOSS -->
+<section id="process" class="relative py-28 bg-[#050505] overflow-hidden">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+        <!-- Heading -->
+        <div class="text-center max-w-3xl mx-auto" data-aos="fade-up">
+
+            <span class="inline-flex px-5 py-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 text-emerald-400">
+                HOW IT WORKS
+            </span>
+
+            <h2 class="mt-8 text-4xl md:text-6xl font-extrabold text-zinc-200">
+                Simple 6-Step Process
+            </h2>
+
+            <p class="mt-6 text-zinc-400">
+                From first contact to final installation, we follow a clear and professional workflow.
+            </p>
+
+        </div>
+
+        <!-- Steps Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-20">
+
+            <!-- Step 1 -->
+            <div class="p-8 rounded-3xl border border-zinc-800 bg-[#111111]">
+                <h3 class="text-emerald-500 font-bold text-xl">Step 1</h3>
+                <h4 class="text-zinc-200 mt-3 font-semibold">Initial Contact</h4>
+                <p class="text-zinc-500 mt-3">Client reaches out via call, WhatsApp, or email.</p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="p-8 rounded-3xl border border-zinc-800 bg-[#111111]">
+                <h3 class="text-emerald-500 font-bold text-xl">Step 2</h3>
+                <h4 class="text-zinc-200 mt-3 font-semibold">Requirement Analysis</h4>
+                <p class="text-zinc-500 mt-3">We understand project needs and site conditions.</p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="p-8 rounded-3xl border border-zinc-800 bg-[#111111]">
+                <h3 class="text-emerald-500 font-bold text-xl">Step 3</h3>
+                <h4 class="text-zinc-200 mt-3 font-semibold">Quotation</h4>
+                <p class="text-zinc-500 mt-3">We provide clear pricing and system plan.</p>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="p-8 rounded-3xl border border-zinc-800 bg-[#111111]">
+                <h3 class="text-emerald-500 font-bold text-xl">Step 4</h3>
+                <h4 class="text-zinc-200 mt-3 font-semibold">Approval</h4>
+                <p class="text-zinc-500 mt-3">Client approves and confirms project start.</p>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="p-8 rounded-3xl border border-zinc-800 bg-[#111111]">
+                <h3 class="text-emerald-500 font-bold text-xl">Step 5</h3>
+                <h4 class="text-zinc-200 mt-3 font-semibold">Installation</h4>
+                <p class="text-zinc-500 mt-3">We carry out professional installation work.</p>
+            </div>
+
+            <!-- Step 6 -->
+            <div class="p-8 rounded-3xl border border-zinc-800 bg-[#111111]">
+                <h3 class="text-emerald-500 font-bold text-xl">Step 6</h3>
+                <h4 class="text-zinc-200 mt-3 font-semibold">Testing & Handover</h4>
+                <p class="text-zinc-500 mt-3">System is tested and handed over to client.</p>
+            </div>
+
+        </div>
+
+        <!-- CTA Button -->
+        <div class="text-center mt-16">
+            <a href="#contact"
+               class="inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-emerald-500 text-black font-bold hover:bg-emerald-400 transition">
+
+                Start Your Project
+
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section
+    id="testimonials"
+    class="relative py-28 bg-[#050505] overflow-hidden">
+
+    <!-- Background Glow -->
+
+    <div
+        class="absolute right-0 top-20 w-[550px] h-[550px] rounded-full bg-emerald-500/10 blur-[180px]">
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+        <!-- Section Header -->
+
+        <div
+            class="max-w-3xl mx-auto text-center"
+            data-aos="fade-up">
+
+            <span
+                class="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 text-emerald-400">
+
+                <i data-lucide="message-square-heart"
+                    class="w-4 h-4"></i>
+
+                CLIENT TESTIMONIALS
+
+            </span>
+
+            <h2
+                class="mt-8 text-4xl md:text-6xl font-extrabold text-zinc-100 leading-tight">
+
+                What Our
+
+                <span class="text-emerald-500">
+
+                    Clients Say
+
+                </span>
+
+            </h2>
+
+            <p
+                class="mt-8 text-lg text-zinc-400 leading-8">
+
+                Our reputation is built on quality workmanship,
+                reliable service, and satisfied clients across
+                homes, businesses, schools, and organizations.
+
+            </p>
+
+        </div>
+
+        <!-- Swiper -->
+
+        <div
+            class="swiper testimonialSwiper mt-20"
+            data-aos="fade-up">
+
+            <div class="swiper-wrapper">
+
+                <!-- ========================= -->
+                <!-- TESTIMONIAL 1 -->
+                <!-- ========================= -->
+
+                <div class="swiper-slide">
+
+                    <div
+                        class="rounded-[32px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-10 h-full hover:border-emerald-500 transition duration-500">
+
+                        <!-- Stars -->
+
+                        <div
+                            class="flex gap-1 text-amber-400 text-xl">
+
+                            ★★★★★
+
+                        </div>
+
+                        <!-- Review -->
+
+                        <p
+                            class="mt-8 text-zinc-400 italic leading-9">
+
+                            "Sovchi Technology installed our CCTV
+                            system professionally. The picture
+                            quality is excellent and we can now
+                            monitor our business remotely from
+                            anywhere."
+
+                        </p>
+
+                        <!-- Client -->
+
+                        <div
+                            class="flex items-center gap-5 mt-10">
+
+                            <img
+                                src="images/team/client1.jpg"
+                                alt="Client"
+                                loading="lazy"
+                                class="w-16 h-16 rounded-full object-cover border border-zinc-700">
+
+                            <div>
+
+                                <h4
+                                    class="font-bold text-zinc-100">
+
+                                    Chinedu Okafor
+
+                                </h4>
+
+                                <p
+                                    class="text-zinc-500">
+
+                                    Business Owner
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                
+                <!-- TESTIMONIAL 2 -->
+                <div class="swiper-slide">
+
+                    <div
+                        class="rounded-[32px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-10 h-full hover:border-amber-500 transition duration-500">
+
+                        <div class="flex gap-1 text-amber-400 text-xl">
+
+                            ★★★★★
+
+                        </div>
+
+                        <p
+                            class="mt-8 text-zinc-400 italic leading-9">
+
+                            "Their solar installation has completely
+                            transformed our business. The team was
+                            professional, punctual and delivered exactly
+                            what was promised."
+
+                        </p>
+
+                        <div
+                            class="flex items-center gap-5 mt-10">
+
+                            <img
+                                src="images/team/client2.jpg"
+                                alt="Client"
+                                loading="lazy"
+                                class="w-16 h-16 rounded-full object-cover border border-zinc-700">
+
+                            <div>
+
+                                <h4 class="font-bold text-zinc-100">
+
+                                    Ngozi Uche
+
+                                </h4>
+
+                                <p class="text-zinc-500">
+
+                                    Store Owner
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                
+                <!-- TESTIMONIAL 3 -->
+                <div class="swiper-slide">
+
+                    <div
+                        class="rounded-[32px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-10 h-full hover:border-emerald-500 transition duration-500">
+
+                        <div class="flex gap-1 text-amber-400 text-xl">
+
+                            ★★★★★
+
+                        </div>
+
+                        <p
+                            class="mt-8 text-zinc-400 italic leading-9">
+
+                            "The office networking project was completed
+                            neatly and on schedule. Cable management and
+                            internet performance exceeded our expectations."
+
+                        </p>
+
+                        <div
+                            class="flex items-center gap-5 mt-10">
+
+                            <img
+                                src="images/team/client3.jpg"
+                                alt="Client"
+                                loading="lazy"
+                                class="w-16 h-16 rounded-full object-cover border border-zinc-700">
+
+                            <div>
+
+                                <h4 class="font-bold text-zinc-100">
+
+                                    Emeka Obi
+
+                                </h4>
+
+                                <p class="text-zinc-500">
+
+                                    IT Manager
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                
+                <!-- TESTIMONIAL 4 -->
+                <div class="swiper-slide">
+
+                    <div
+                        class="rounded-[32px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-10 h-full hover:border-amber-500 transition duration-500">
+
+                        <div class="flex gap-1 text-amber-400 text-xl">
+
+                            ★★★★★
+
+                        </div>
+
+                        <p
+                            class="mt-8 text-zinc-400 italic leading-9">
+
+                            "From consultation to installation, everything
+                            was smooth. I highly recommend Sovchi Technology
+                            for anyone looking for quality security solutions."
+
+                        </p>
+
+                        <div
+                            class="flex items-center gap-5 mt-10">
+
+                            <img
+                                src="images/team/client4.jpg"
+                                alt="Client"
+                                loading="lazy"
+                                class="w-16 h-16 rounded-full object-cover border border-zinc-700">
+
+                            <div>
+
+                                <h4 class="font-bold text-zinc-100">
+
+                                    Adaeze Nwosu
+
+                                </h4>
+
+                                <p class="text-zinc-500">
+
+                                    Home Owner
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Pagination -->
+            <div class="swiper-pagination mt-12"></div>
+
+            <!-- Navigation -->
+            <div class="swiper-button-next text-emerald-500"></div>
+            <div class="swiper-button-prev text-emerald-500"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FAQ SECTION -->
+<section
+    id="faq"
+    class="relative py-28 bg-[#090909] overflow-hidden">
+
+    <!-- Background Glow -->
+
+    <div
+        class="absolute left-0 top-20 w-[500px] h-[500px] rounded-full bg-emerald-500/10 blur-[180px]">
+    </div>
+
+    <div class="relative max-w-5xl mx-auto px-6 lg:px-8">
+
+        <!-- Heading -->
+
+        <div
+            class="max-w-3xl mx-auto text-center"
+            data-aos="fade-up">
+
+            <span
+                class="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 text-emerald-400">
+
+                <i data-lucide="circle-help" class="w-4 h-4"></i>
+
+                FREQUENTLY ASKED QUESTIONS
+
+            </span>
+
+            <h2
+                class="mt-8 text-4xl md:text-6xl font-extrabold text-zinc-100">
+
+                Questions We
+
+                <span class="text-emerald-500">
+
+                    Get Often
+
+                </span>
+
+            </h2>
+
+            <p
+                class="mt-8 text-lg text-zinc-400 leading-8">
+
+                Find answers to the most common questions about our
+                services, installation process and support.
+
+            </p>
+
+        </div>
+
+        <!-- FAQ Container -->
+
+        <div
+            class="mt-20 space-y-6">
+
+            <!-- FAQ 1 -->
+
+            <div
+                class="faq-item rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl overflow-hidden"
+                data-aos="fade-up">
+
+                <button
+                    class="faq-btn w-full flex items-center justify-between px-8 py-6 text-left">
+
+                    <span class="text-xl font-semibold text-zinc-100">
+
+                        Do you install CCTV systems anywhere in Nigeria?
+
+                    </span>
+
+                    <i
+                        data-lucide="plus"
+                        class="faq-icon w-6 h-6 text-emerald-500 transition-all duration-300">
+                    </i>
+
+                </button>
+
+                <div class="faq-content hidden px-8 pb-8">
+
+                    <p class="text-zinc-400 leading-8">
+
+                        Yes. We provide CCTV installation services for
+                        homes, offices, schools, hotels, churches and
+                        commercial properties across Nigeria.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- FAQ 2 -->
+
+            <div
+                class="faq-item rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl overflow-hidden"
+                data-aos="fade-up"
+                data-aos-delay="100">
+
+                <button
+                    class="faq-btn w-full flex items-center justify-between px-8 py-6 text-left">
+
+                    <span class="text-xl font-semibold text-zinc-100">
+
+                        How long does a typical installation take?
+
+                    </span>
+
+                    <i
+                        data-lucide="plus"
+                        class="faq-icon w-6 h-6 text-emerald-500 transition-all duration-300">
+                    </i>
+
+                </button>
+
+                <div class="faq-content hidden px-8 pb-8">
+
+                    <p class="text-zinc-400 leading-8">
+
+                        Most residential projects are completed within
+                        one day, while larger commercial installations
+                        may require additional time depending on size.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- FAQ 3 -->
+
+            <div
+                class="faq-item rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl overflow-hidden"
+                data-aos="fade-up"
+                data-aos-delay="200">
+
+                <button
+                    class="faq-btn w-full flex items-center justify-between px-8 py-6 text-left">
+
+                    <span class="text-xl font-semibold text-zinc-100">
+
+                        Do your solar systems include a warranty?
+
+                    </span>
+
+                    <i
+                        data-lucide="plus"
+                        class="faq-icon w-6 h-6 text-emerald-500 transition-all duration-300">
+                    </i>
+
+                </button>
+
+                <div class="faq-content hidden px-8 pb-8">
+
+                    <p class="text-zinc-400 leading-8">
+
+                        Yes. Our solar components come with manufacturer
+                        warranties, and we also provide professional
+                        installation support after project completion.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- FAQ 4 -->
+
+            <div
+                class="faq-item rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl overflow-hidden"
+                data-aos="fade-up"
+                data-aos-delay="300">
+
+                <button
+                    class="faq-btn w-full flex items-center justify-between px-8 py-6 text-left">
+
+                    <span class="text-xl font-semibold text-zinc-100">
+
+                        Do you provide maintenance after installation?
+
+                    </span>
+
+                    <i
+                        data-lucide="plus"
+                        class="faq-icon w-6 h-6 text-emerald-500 transition-all duration-300">
+                    </i>
+
+                </button>
+
+                <div class="faq-content hidden px-8 pb-8">
+
+                    <p class="text-zinc-400 leading-8">
+
+                        Yes. We offer preventive maintenance, repairs,
+                        upgrades, troubleshooting, and technical support
+                        for all installed systems.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- FAQ 5 -->
+
+            <div
+                class="faq-item rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl overflow-hidden"
+                data-aos="fade-up"
+                data-aos-delay="400">
+
+                <button
+                    class="faq-btn w-full flex items-center justify-between px-8 py-6 text-left">
+
+                    <span class="text-xl font-semibold text-zinc-100">
+
+                        Can I monitor my CCTV cameras remotely?
+
+                    </span>
+
+                    <i
+                        data-lucide="plus"
+                        class="faq-icon w-6 h-6 text-emerald-500 transition-all duration-300">
+                    </i>
+
+                </button>
+
+                <div class="faq-content hidden px-8 pb-8">
+
+                    <p class="text-zinc-400 leading-8">
+
+                        Absolutely. We configure secure remote access so
+                        you can view your cameras from your smartphone,
+                        tablet, or computer wherever you are.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- FAQ 6 -->
+
+            <div
+                class="faq-item rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl overflow-hidden"
+                data-aos="fade-up"
+                data-aos-delay="500">
+
+                <button
+                    class="faq-btn w-full flex items-center justify-between px-8 py-6 text-left">
+
+                    <span class="text-xl font-semibold text-zinc-100">
+
+                        How do I request a quotation?
+
+                    </span>
+
+                    <i
+                        data-lucide="plus"
+                        class="faq-icon w-6 h-6 text-emerald-500 transition-all duration-300">
+                    </i>
+
+                </button>
+
+                <div class="faq-content hidden px-8 pb-8">
+
+                    <p class="text-zinc-400 leading-8">
+
+                        Simply contact us through the form below, call us,
+                        or send a WhatsApp message. We'll discuss your
+                        requirements and provide a detailed quotation.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section
+    id="contact"
+    class="relative py-28 bg-[#050505] overflow-hidden">
+
+    <!-- Background Glow -->
+
+    <div
+        class="absolute right-0 bottom-0 w-[550px] h-[550px] rounded-full bg-emerald-500/10 blur-[180px]">
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-8">
+
+        <!-- Heading -->
+
+        <div
+            class="max-w-3xl mx-auto text-center"
+            data-aos="fade-up">
+
+            <span
+                class="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 text-emerald-400">
+
+                <i data-lucide="phone-call"
+                    class="w-4 h-4"></i>
+
+                CONTACT US
+
+            </span>
+
+            <h2
+                class="mt-8 text-4xl md:text-6xl font-extrabold text-zinc-100">
+
+                Let's Build Something
+
+                <span class="text-emerald-500">
+
+                    Amazing Together
+
+                </span>
+
+            </h2>
+
+            <p
+                class="mt-8 text-lg text-zinc-400 leading-8">
+
+                Ready to install CCTV, Solar, Networking,
+                Electrical or Smart Security solutions?
+                Contact our team today.
+
+            </p>
+
+        </div>
+
+        <div
+            class="grid lg:grid-cols-2 gap-16 mt-20">
+
+            
+            <!-- LEFT -->
+
+            <div
+                data-aos="fade-right">
+
+                <div class="space-y-6">
+
+                    <!-- Phone -->
+
+                    <div
+                        class="flex items-start gap-5 rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-8">
+
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-emerald-500/10 flex items-center justify-center">
+
+                            <i
+                                data-lucide="phone"
+                                class="w-7 h-7 text-emerald-500"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h3
+                                class="text-xl font-bold text-zinc-100">
+
+                                Phone
+
+                            </h3>
+
+                            <p
+                                class="mt-3 text-zinc-400">
+
+                                +234 XXX XXX XXXX
+
+                            </p>
+
+                            <p
+                                class="text-zinc-500 mt-1">
+
+                                Monday – Saturday
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Email -->
+
+                    <div
+                        class="flex items-start gap-5 rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-8">
+
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-amber-500/10 flex items-center justify-center">
+
+                            <i
+                                data-lucide="mail"
+                                class="w-7 h-7 text-amber-500"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h3
+                                class="text-xl font-bold text-zinc-100">
+
+                                Email
+
+                            </h3>
+
+                            <p
+                                class="mt-3 text-zinc-400">
+
+                                strapman4life@gmail.com
+
+                            </p>
+
+                            <p
+                                class="text-zinc-500 mt-1">
+
+                                Response within 24 hours
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Address -->
+
+                    <div
+                        class="flex items-start gap-5 rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-8">
+
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-emerald-500/10 flex items-center justify-center">
+
+                            <i
+                                data-lucide="map-pin"
+                                class="w-7 h-7 text-emerald-500"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h3
+                                class="text-xl font-bold text-zinc-100">
+
+                                Location
+
+                            </h3>
+
+                            <p
+                                class="mt-3 text-zinc-400">
+
+                                Nigeria
+
+                            </p>
+
+                            <p
+                                class="text-zinc-500 mt-1">
+
+                                We serve clients nationwide.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Business Hours -->
+
+                <div
+                    class="mt-10 rounded-3xl border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-8">
+
+                    <h3
+                        class="text-2xl font-bold text-zinc-100">
+
+                        Business Hours
+
+                    </h3>
+
+                    <div class="mt-6 space-y-4">
+
+                        <div class="flex justify-between">
+
+                            <span class="text-zinc-400">
+                                Monday – Friday
+                            </span>
+
+                            <span class="text-emerald-400">
+                                8:00 AM – 6:00 PM
+                            </span>
+
+                        </div>
+
+                        <div class="flex justify-between">
+
+                            <span class="text-zinc-400">
+                                Saturday
+                            </span>
+
+                            <span class="text-emerald-400">
+                                9:00 AM – 4:00 PM
+                            </span>
+
+                        </div>
+
+                        <div class="flex justify-between">
+
+                            <span class="text-zinc-400">
+                                Sunday
+                            </span>
+
+                            <span class="text-amber-400">
+                                Closed
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+            
+            <!-- RIGHT : CONTACT FORM -->
+            <div
+                data-aos="fade-left">
+
+                <div
+                    class="rounded-[32px] border border-zinc-800 bg-[#111111]/80 backdrop-blur-xl p-8">
+
+                    <h3
+                        class="text-3xl font-bold text-zinc-100">
+
+                        Request a Free Quote
+
+                    </h3>
+
+                    <p
+                        class="mt-4 text-zinc-500 leading-8">
+
+                        Fill out the form below and we'll get back to you
+                        as soon as possible.
+
+                    </p>
+
+                    <form
+                        class="mt-10 space-y-6">
+
+                        <!-- Name -->
+
+                        <div>
+
+                            <label
+                                for="name"
+                                class="block mb-2 text-sm text-zinc-400">
+
+                                Full Name
+
+                            </label>
+
+                            <input
+                                id="name"
+                                type="text"
+                                placeholder="John Doe"
+                                required
+                                class="w-full rounded-2xl bg-[#090909] border border-zinc-700 px-5 py-4 text-zinc-300 placeholder:text-zinc-600 focus:border-emerald-500 focus:outline-none transition">
+
+                        </div>
+
+                        <!-- Email -->
+
+                        <div>
+
+                            <label
+                                for="email"
+                                class="block mb-2 text-sm text-zinc-400">
+
+                                Email Address
+
+                            </label>
+
+                            <input
+                                id="email"
+                                type="email"
+                                placeholder="john@example.com"
+                                required
+                                class="w-full rounded-2xl bg-[#090909] border border-zinc-700 px-5 py-4 text-zinc-300 placeholder:text-zinc-600 focus:border-emerald-500 focus:outline-none transition">
+
+                        </div>
+
+                        <!-- Phone -->
+
+                        <div>
+
+                            <label
+                                for="phone"
+                                class="block mb-2 text-sm text-zinc-400">
+
+                                Phone Number
+
+                            </label>
+
+                            <input
+                                id="phone"
+                                type="tel"
+                                placeholder="+234..."
+                                class="w-full rounded-2xl bg-[#090909] border border-zinc-700 px-5 py-4 text-zinc-300 placeholder:text-zinc-600 focus:border-emerald-500 focus:outline-none transition">
+
+                        </div>
+
+                        <!-- Service -->
+
+                        <div>
+
+                            <label
+                                for="service"
+                                class="block mb-2 text-sm text-zinc-400">
+
+                                Service Needed
+
+                            </label>
+
+                            <select
+                                id="service"
+                                class="w-full rounded-2xl bg-[#090909] border border-zinc-700 px-5 py-4 text-zinc-300 focus:border-emerald-500 focus:outline-none transition">
+
+                                <option value="">Select a Service</option>
+                                <option>CCTV Installation</option>
+                                <option>Solar Installation</option>
+                                <option>Network Installation</option>
+                                <option>Electrical Installation</option>
+                                <option>Smart Lock Systems</option>
+                                <option>DSTV Installation</option>
+                                <option>CBT Centre Setup</option>
+
+                            </select>
+
+                        </div>
+
+                        <!-- Message -->
+
+                        <div>
+
+                            <label
+                                for="message"
+                                class="block mb-2 text-sm text-zinc-400">
+
+                                Project Details
+
+                            </label>
+
+                            <textarea
+                                id="message"
+                                rows="6"
+                                placeholder="Tell us about your project..."
+                                class="w-full rounded-2xl bg-[#090909] border border-zinc-700 px-5 py-4 text-zinc-300 placeholder:text-zinc-600 resize-none focus:border-emerald-500 focus:outline-none transition"></textarea>
+
+                        </div>
+
+                        <!-- Button -->
+
+                        <button
+                            type="submit"
+                            class="w-full py-4 rounded-2xl bg-emerald-500 text-black font-bold hover:bg-emerald-400 transition duration-300">
+
+                            Send Message
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer
+    class="relative bg-[#090909] border-t border-zinc-800 overflow-hidden">
+
+    <!-- Background Glow -->
+
+    <div
+        class="absolute left-1/2 -translate-x-1/2 top-0 w-[550px] h-[550px] rounded-full bg-emerald-500/10 blur-[180px]">
+    </div>
+
+    <div
+        class="relative max-w-7xl mx-auto px-6 lg:px-8 pt-24">
+
+        <div
+            class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+            <!-- ========================= -->
+            <!-- COMPANY -->
+            <!-- ========================= -->
+
+            <div>
+
+                <div
+                    class="flex items-center gap-4">
+
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-emerald-500 flex items-center justify-center">
+
+                        <i
+                            data-lucide="shield-check"
+                            class="w-7 h-7 text-black">
+                        </i>
+
+                    </div>
+
+                    <div>
+
+                        <h2
+                            class="text-3xl font-black text-emerald-500">
+
+                            SOVCHI
+
+                        </h2>
+
+                        <p
+                            class="tracking-[0.35em] text-xs text-zinc-500 uppercase">
+
+                            Technology
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <p
+                    class="mt-8 text-zinc-500 leading-8">
+
+                    Sovchi Technology delivers premium CCTV installation,
+                    solar systems, networking, electrical services,
+                    smart security solutions and professional technical
+                    support across Nigeria.
+
+                </p>
+
+                <!-- Social -->
+
+                <div
+                    class="flex gap-4 mt-8">
+
+                    <a
+                        href="#"
+                        class="w-12 h-12 rounded-xl border border-zinc-700 flex items-center justify-center hover:border-emerald-500 hover:bg-emerald-500/10 transition">
+
+                        <i
+                            data-lucide="facebook"
+                            class="w-5 h-5 text-emerald-500">
+                        </i>
+
+                    </a>
+
+                    <a
+                        href="#"
+                        class="w-12 h-12 rounded-xl border border-zinc-700 flex items-center justify-center hover:border-emerald-500 hover:bg-emerald-500/10 transition">
+
+                        <i
+                            data-lucide="instagram"
+                            class="w-5 h-5 text-emerald-500">
+                        </i>
+
+                    </a>
+
+                    <a
+                        href="#"
+                        class="w-12 h-12 rounded-xl border border-zinc-700 flex items-center justify-center hover:border-emerald-500 hover:bg-emerald-500/10 transition">
+
+                        <i
+                            data-lucide="linkedin"
+                            class="w-5 h-5 text-emerald-500">
+                        </i>
+
+                    </a>
+
+                    <a
+                        href="#"
+                        class="w-12 h-12 rounded-xl border border-zinc-700 flex items-center justify-center hover:border-emerald-500 hover:bg-emerald-500/10 transition">
+
+                        <i
+                            data-lucide="youtube"
+                            class="w-5 h-5 text-emerald-500">
+                        </i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div>
+
+                <h3
+                    class="text-xl font-bold text-zinc-100">
+
+                    Quick Links
+
+                </h3>
+
+                <ul
+                    class="mt-8 space-y-4">
+
+                    <li>
+                        <a href="#home"
+                            class="text-zinc-500 hover:text-emerald-400 transition">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#about"
+                            class="text-zinc-500 hover:text-emerald-400 transition">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#services"
+                            class="text-zinc-500 hover:text-emerald-400 transition">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#portfolio"
+                            class="text-zinc-500 hover:text-emerald-400 transition">
+                            Portfolio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact"
+                            class="text-zinc-500 hover:text-emerald-400 transition">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- SERVICES -->
+            <div>
+
+                <h3
+                    class="text-xl font-bold text-zinc-100">
+
+                    Our Services
+
+                </h3>
+
+                <ul
+                    class="mt-8 space-y-4 text-zinc-500">
+
+                    <li>CCTV Installation</li>
+
+                    <li>Solar Installation</li>
+
+                    <li>Network Installation</li>
+
+                    <li>Electrical Installation</li>
+
+                    <li>Smart Lock Systems</li>
+
+                    <li>DSTV Installation</li>
+
+                    <li>CBT Centre Setup</li>
+
+                </ul>
+
+            </div>
+
+            <!-- CONTACT -->
+            <div>
+
+                <h3
+                    class="text-xl font-bold text-zinc-100">
+
+                    Contact
+
+                </h3>
+
+                <div
+                    class="mt-8 space-y-6">
+
+                    <!-- Phone -->
+
+                    <div class="flex items-start gap-4">
+
+                        <div
+                            class="w-10 h-10 rounded-xl bg-emerald-500/10 flex items-center justify-center">
+
+                            <i
+                                data-lucide="phone"
+                                class="w-5 h-5 text-emerald-500"></i>
+
+                        </div>
+
+                        <div>
+
+                            <p class="text-zinc-500 text-sm">
+
+                                Phone
+
+                            </p>
+
+                            <p class="text-zinc-300">
+
+                                +234 805 902 3754
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Email -->
+
+                    <div class="flex items-start gap-4">
+
+                        <div
+                            class="w-10 h-10 rounded-xl bg-amber-500/10 flex items-center justify-center">
+
+                            <i
+                                data-lucide="mail"
+                                class="w-5 h-5 text-amber-500"></i>
+
+                        </div>
+
+                        <div>
+
+                            <p class="text-zinc-500 text-sm">
+
+                                Email
+
+                            </p>
+
+                            <p class="text-zinc-300 break-all">
+
+                                strapeman4life@gmail.com
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Address -->
+
+                    <div class="flex items-start gap-4">
+
+                        <div
+                            class="w-10 h-10 rounded-xl bg-emerald-500/10 flex items-center justify-center">
+
+                            <i
+                                data-lucide="map-pin"
+                                class="w-5 h-5 text-emerald-500"></i>
+
+                        </div>
+
+                        <div>
+
+                            <p class="text-zinc-500 text-sm">
+
+                                Address
+
+                            </p>
+
+                            <p class="text-zinc-300">
+
+                                Nigeria
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+
+        <div
+            class="mt-20 mb-8 h-px bg-gradient-to-r from-transparent via-zinc-700 to-transparent">
+        </div>
+
+        <!-- Bottom Footer -->
+
+        <div
+            class="pb-10 flex flex-col md:flex-row items-center justify-between gap-6">
+
+            <p
+                class="text-zinc-500 text-center md:text-left">
+
+                © 2026 Sovchi Technology. All rights reserved.
+
+            </p>
+
+            <a
+                href="#home"
+                id="backToTop"
+                class="fixed bottom-6 left-6 z-40 w-14 h-14 rounded-full bg-bla-500 opacity-0 items-center justify-center shadow-xl hover:scale-110 transition"></a>
+
+                <i
+                    data-lucide="chevron-up"
+                    class="w-6 h-6 text-black">
+                </i>
+
+            </a>
+
+        </div>
+
+    </div>
 </footer>
+
+<!-- Floating Action Buttons -->
+<div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
+
+    <!-- ACTIONS (hidden by default) -->
+    <div id="fabMenu" class="hidden flex flex-col gap-3 items-end">
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/234XXXXXXXXXX"
+           class="w-14 h-14 rounded-full bg-green-500 flex items-center justify-center shadow-xl hover:scale-110 transition">
+            <i data-lucide="message-circle" class="w-6 h-6 text-black"></i>
+        </a>
+
+        <!-- Call -->
+        <a href="tel:+234XXXXXXXXXX"
+           class="w-14 h-14 rounded-full bg-emerald-500 flex items-center justify-center shadow-xl hover:scale-110 transition">
+            <i data-lucide="phone" class="w-6 h-6 text-black"></i>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:info@sovchi.com"
+           class="w-14 h-14 rounded-full bg-amber-500 flex items-center justify-center shadow-xl hover:scale-110 transition">
+            <i data-lucide="mail" class="w-6 h-6 text-black"></i>
+        </a>
+
+        <!-- Back to Top -->
+        <a href="#home"
+           class="w-14 h-14 rounded-full bg-zinc-800 flex items-center justify-center shadow-xl hover:scale-110 transition">
+            <i data-lucide="chevron-up" class="w-6 h-6 text-white"></i>
+        </a>
+
+    </div>
+
+    <!-- MAIN + BUTTON -->
+    <button id="fabBtn"
+        class="w-16 h-16 rounded-full bg-emerald-500 flex items-center justify-center shadow-2xl hover:scale-110 transition">
+
+        <i data-lucide="plus" class="w-7 h-7 text-black"></i>
+
+    </button>
+
+</div>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+
+
 </body>
 </html>
